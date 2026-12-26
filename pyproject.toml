@@ -1,0 +1,24 @@
+[project]
+name = "fastapi-guard-benchmark"
+version = "0.1.0"
+description = "Reproducible performance benchmark of fastapi-guard against plain FastAPI"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "fastapi>=0.109.0",
+    "uvicorn>=0.30.0",
+    "httptools>=0.6.0",
+    "fastapi-guard==8.1.3",
+    "redis>=5.0.0",
+    "psutil>=5.9.0",
+    "sqlalchemy[asyncio]>=2.0.30",
+    "asyncpg>=0.29.0",
+]
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.8.0",
+    "httpx>=0.27.0",
+]
+
+[tool.uv]
+package = false
