@@ -1,0 +1,35 @@
+time="2026-12-26T19:16:24+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56652->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:24+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56651->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:24+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56650->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:24+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T19:16:24+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56649->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:24+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56648->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:24+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56647->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:24+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56646->127.0.0.1:8090: read: connection reset by peer"
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_malicious......: 258     48.417244/s
+    dur_malicious........: avg=5.06s min=0s     med=5.22s max=5.28s p(90)=5.28s p(95)=5.28s p(99)=5.28s
+    status_400...........: 250     46.915934/s
+    status_other.........: 8       1.50131/s
+
+    HTTP
+    http_req_duration....: avg=5.06s min=0s     med=5.22s max=5.28s p(90)=5.28s p(95)=5.28s p(99)=5.28s
+    http_req_failed......: 100.00% 258 out of 258
+    http_reqs............: 258     48.417244/s
+
+    EXECUTION
+    iteration_duration...: avg=5.07s min=1.33ms med=5.22s max=5.32s p(90)=5.31s p(95)=5.31s p(99)=5.32s
+    iterations...........: 258     48.417244/s
+    vus..................: 248     min=248        max=250
+    vus_max..............: 250     min=250        max=250
+
+    NETWORK
+    data_received........: 43 kB   8.0 kB/s
+    data_sent............: 67 kB   13 kB/s
+
+
+

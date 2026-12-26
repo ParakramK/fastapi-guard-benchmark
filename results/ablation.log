@@ -1,0 +1,38 @@
+E_selected_7cat                health          {'status': [200], 'n': 30, 'cpu_ms_median': 17.764, 'cpu_ms_min': 13.625, 'cpu_ms_max': 22.159, 'wall_ms_median': 17.747}
+E_selected_7cat                get_data        {'status': [200], 'n': 30, 'cpu_ms_median': 18.01, 'cpu_ms_min': 16.16, 'cpu_ms_max': 20.746, 'wall_ms_median': 17.983}
+E_selected_7cat                post_small      {'status': [200], 'n': 20, 'cpu_ms_median': 37.821, 'cpu_ms_min': 35.668, 'cpu_ms_max': 42.807, 'wall_ms_median': 37.747}
+E_selected_7cat                post_legit_text {'status': [200], 'n': 20, 'cpu_ms_median': 35.033, 'cpu_ms_min': 32.586, 'cpu_ms_max': 37.973, 'wall_ms_median': 34.972}
+E_selected_7cat                post_malicious  {'status': [400], 'n': 20, 'cpu_ms_median': 31.151, 'cpu_ms_min': 29.145, 'cpu_ms_max': 34.954, 'wall_ms_median': 30.958}
+E_selected_7cat                post_large      {'status': [200], 'n': 7, 'cpu_ms_median': 791.672, 'cpu_ms_min': 782.967, 'cpu_ms_max': 797.417, 'wall_ms_median': 787.041}
+E_all_19cat                    health          {'status': [200], 'n': 30, 'cpu_ms_median': 30.129, 'cpu_ms_min': 21.404, 'cpu_ms_max': 34.654, 'wall_ms_median': 30.388}
+E_all_19cat                    get_data        {'status': [200], 'n': 30, 'cpu_ms_median': 31.331, 'cpu_ms_min': 28.508, 'cpu_ms_max': 33.628, 'wall_ms_median': 31.613}
+E_all_19cat                    post_small      {'status': [200], 'n': 20, 'cpu_ms_median': 69.446, 'cpu_ms_min': 66.032, 'cpu_ms_max': 74.686, 'wall_ms_median': 69.958}
+E_all_19cat                    post_legit_text {'status': [200], 'n': 20, 'cpu_ms_median': 63.479, 'cpu_ms_min': 58.902, 'cpu_ms_max': 66.794, 'wall_ms_median': 63.974}
+E_all_19cat                    post_malicious  {'status': [400], 'n': 20, 'cpu_ms_median': 55.414, 'cpu_ms_min': 50.663, 'cpu_ms_max': 61.2, 'wall_ms_median': 55.769}
+E_all_19cat                    post_large      {'status': [200], 'n': 7, 'cpu_ms_median': 1656.416, 'cpu_ms_min': 1642.909, 'cpu_ms_max': 1670.652, 'wall_ms_median': 1666.221}
+E_min_samples_1000             health          {'status': [200], 'n': 30, 'cpu_ms_median': 13.946, 'cpu_ms_min': 12.875, 'cpu_ms_max': 15.228, 'wall_ms_median': 13.899}
+E_min_samples_1000             get_data        {'status': [200], 'n': 30, 'cpu_ms_median': 15.787, 'cpu_ms_min': 14.632, 'cpu_ms_max': 16.642, 'wall_ms_median': 15.762}
+E_min_samples_1000             post_small      {'status': [200], 'n': 20, 'cpu_ms_median': 132.536, 'cpu_ms_min': 34.311, 'cpu_ms_max': 183.854, 'wall_ms_median': 132.81}
+E_min_samples_1000             post_legit_text {'status': [200], 'n': 20, 'cpu_ms_median': 83.051, 'cpu_ms_min': 66.345, 'cpu_ms_max': 118.82, 'wall_ms_median': 83.146}
+E_min_samples_1000             post_malicious  {'status': [400], 'n': 20, 'cpu_ms_median': 52.831, 'cpu_ms_min': 46.332, 'cpu_ms_max': 88.794, 'wall_ms_median': 52.695}
+E_min_samples_1000             post_large      {'status': [200], 'n': 7, 'cpu_ms_median': 1826.975, 'cpu_ms_min': 1686.634, 'cpu_ms_max': 1986.353, 'wall_ms_median': 1825.998}
+E_body_off                     health          {'status': [200], 'n': 30, 'cpu_ms_median': 16.353, 'cpu_ms_min': 12.314, 'cpu_ms_max': 19.037, 'wall_ms_median': 16.319}
+E_body_off                     get_data        {'status': [200], 'n': 30, 'cpu_ms_median': 16.407, 'cpu_ms_min': 14.718, 'cpu_ms_max': 20.308, 'wall_ms_median': 16.368}
+E_body_off                     post_small      {'status': [200], 'n': 20, 'cpu_ms_median': 22.85, 'cpu_ms_min': 20.974, 'cpu_ms_max': 27.355, 'wall_ms_median': 22.887}
+E_body_off                     post_legit_text {'status': [200], 'n': 20, 'cpu_ms_median': 22.361, 'cpu_ms_min': 20.329, 'cpu_ms_max': 27.689, 'wall_ms_median': 22.366}
+E_body_off                     post_malicious  {'status': [200], 'n': 20, 'cpu_ms_median': 22.483, 'cpu_ms_min': 20.988, 'cpu_ms_max': 26.675, 'wall_ms_median': 22.52}
+E_body_off                     post_large      {'status': [200], 'n': 7, 'cpu_ms_median': 23.239, 'cpu_ms_min': 21.508, 'cpu_ms_max': 26.008, 'wall_ms_median': 23.254}
+E_body_off_min_samples_1000    health          {'status': [200], 'n': 30, 'cpu_ms_median': 12.92, 'cpu_ms_min': 11.629, 'cpu_ms_max': 13.702, 'wall_ms_median': 12.903}
+E_body_off_min_samples_1000    get_data        {'status': [200], 'n': 30, 'cpu_ms_median': 14.28, 'cpu_ms_min': 13.527, 'cpu_ms_max': 15.421, 'wall_ms_median': 14.267}
+E_body_off_min_samples_1000    post_small      {'status': [200], 'n': 20, 'cpu_ms_median': 21.289, 'cpu_ms_min': 20.211, 'cpu_ms_max': 22.75, 'wall_ms_median': 21.291}
+E_body_off_min_samples_1000    post_legit_text {'status': [200], 'n': 20, 'cpu_ms_median': 98.577, 'cpu_ms_min': 80.545, 'cpu_ms_max': 113.219, 'wall_ms_median': 98.951}
+E_body_off_min_samples_1000    post_malicious  {'status': [200], 'n': 20, 'cpu_ms_median': 61.961, 'cpu_ms_min': 42.406, 'cpu_ms_max': 79.772, 'wall_ms_median': 62.126}
+E_body_off_min_samples_1000    post_large      {'status': [200], 'n': 7, 'cpu_ms_median': 49.776, 'cpu_ms_min': 39.689, 'cpu_ms_max': 69.422, 'wall_ms_median': 49.852}
+
+| Variant | health | get_data | post_small | post_legit_text | post_malicious | post_large |
+|---|---|---|---|---|---|---|
+| E_selected_7cat | 17.8 ms CPU (HTTP 200) | 18.0 ms CPU (HTTP 200) | 37.8 ms CPU (HTTP 200) | 35.0 ms CPU (HTTP 200) | 31.2 ms CPU (HTTP 400) | 791.7 ms CPU (HTTP 200) |
+| E_all_19cat | 30.1 ms CPU (HTTP 200) | 31.3 ms CPU (HTTP 200) | 69.4 ms CPU (HTTP 200) | 63.5 ms CPU (HTTP 200) | 55.4 ms CPU (HTTP 400) | 1656.4 ms CPU (HTTP 200) |
+| E_min_samples_1000 | 13.9 ms CPU (HTTP 200) | 15.8 ms CPU (HTTP 200) | 132.5 ms CPU (HTTP 200) | 83.1 ms CPU (HTTP 200) | 52.8 ms CPU (HTTP 400) | 1827.0 ms CPU (HTTP 200) |
+| E_body_off | 16.4 ms CPU (HTTP 200) | 16.4 ms CPU (HTTP 200) | 22.9 ms CPU (HTTP 200) | 22.4 ms CPU (HTTP 200) | 22.5 ms CPU (HTTP 200) | 23.2 ms CPU (HTTP 200) |
+| E_body_off_min_samples_1000 | 12.9 ms CPU (HTTP 200) | 14.3 ms CPU (HTTP 200) | 21.3 ms CPU (HTTP 200) | 98.6 ms CPU (HTTP 200) | 62.0 ms CPU (HTTP 200) | 49.8 ms CPU (HTTP 200) |

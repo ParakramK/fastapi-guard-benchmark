@@ -1,0 +1,48 @@
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:55:11+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_get_data.................: 3000  734.631869/s
+    count_health...................: 2010  492.203352/s
+    count_post_data................: 3000  734.631869/s
+    count_post_large...............: 2000  489.754579/s
+    dur_get_data...................: avg=75.73ms  min=63.24ms med=72.31ms  max=116.45ms p(90)=79.37ms  p(95)=112.14ms p(99)=116.41ms
+    dur_health.....................: avg=79.75ms  min=0s      med=72.31ms  max=149.22ms p(90)=116.03ms p(95)=116.68ms p(99)=116.9ms 
+    dur_post_data..................: avg=105.88ms min=81.18ms med=91.25ms  max=157.39ms p(90)=147.1ms  p(95)=149.1ms  p(99)=151.19ms
+    dur_post_large.................: avg=153.13ms min=95.13ms med=146.32ms max=202.06ms p(90)=193.22ms p(95)=199.16ms p(99)=202.02ms
+    status_200.....................: 9996  2447.793386/s
+    status_other...................: 14    3.428282/s
+
+    HTTP
+    http_req_duration..............: avg=101.04ms min=0s      med=88.01ms  max=202.06ms p(90)=149.31ms p(95)=175.86ms p(99)=199.16ms
+      { expected_response:true }...: avg=101.18ms min=33.1ms  med=88.02ms  max=202.06ms p(90)=149.32ms p(95)=175.86ms p(99)=199.16ms
+    http_req_failed................: 0.13% 14 out of 10010
+    http_reqs......................: 10010 2451.221668/s
+
+    EXECUTION
+    iteration_duration.............: avg=101.38ms min=2.23ms  med=88.93ms  max=202.14ms p(90)=149.4ms  p(95)=175.93ms p(99)=199.25ms
+    iterations.....................: 10010 2451.221668/s
+    vus............................: 250   min=250         max=250
+    vus_max........................: 250   min=250         max=250
+
+    NETWORK
+    data_received..................: 20 MB 4.8 MB/s
+    data_sent......................: 92 MB 23 MB/s
+
+
+

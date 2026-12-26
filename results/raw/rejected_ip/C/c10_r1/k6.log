@@ -1,0 +1,32 @@
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_get_data.......: 15529   1940.78512/s
+    count_health.........: 10360   1294.773253/s
+    count_post_data......: 15513   1938.78547/s
+    count_post_large.....: 10340   1292.273691/s
+    dur_get_data.........: avg=1.48ms min=1.08ms med=1.41ms max=19.8ms  p(90)=1.73ms p(95)=1.85ms p(99)=2.24ms
+    dur_health...........: avg=1.51ms min=1.05ms med=1.42ms max=19.88ms p(90)=1.77ms p(95)=1.9ms  p(99)=2.31ms
+    dur_post_data........: avg=1.52ms min=1.07ms med=1.44ms max=20.32ms p(90)=1.77ms p(95)=1.9ms  p(99)=2.35ms
+    dur_post_large.......: avg=1.56ms min=1.1ms  med=1.48ms max=20.38ms p(90)=1.83ms p(95)=1.97ms p(99)=2.38ms
+    status_403...........: 51742   6466.617534/s
+
+    HTTP
+    http_req_duration....: avg=1.51ms min=1.05ms med=1.43ms max=20.38ms p(90)=1.77ms p(95)=1.9ms  p(99)=2.32ms
+    http_req_failed......: 100.00% 51742 out of 51742
+    http_reqs............: 51742   6466.617534/s
+
+    EXECUTION
+    iteration_duration...: avg=1.54ms min=1.09ms med=1.46ms max=20.43ms p(90)=1.8ms  p(95)=1.93ms p(99)=2.35ms
+    iterations...........: 51742   6466.617534/s
+    vus..................: 10      min=10             max=10
+    vus_max..............: 10      min=10             max=10
+
+    NETWORK
+    data_received........: 7.7 MB  964 kB/s
+    data_sent............: 477 MB  60 MB/s
+
+
+

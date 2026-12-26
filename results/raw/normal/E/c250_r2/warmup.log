@@ -1,0 +1,32 @@
+time="2026-12-26T18:52:02+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:62459->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T18:52:02+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:62460->127.0.0.1:8090: read: connection reset by peer"
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_get_data.................: 2     0.43012/s
+    count_health...................: 500   107.529911/s
+    dur_get_data...................: avg=1.8s  min=1.8s   med=1.8s max=1.8s  p(90)=1.8s  p(95)=1.8s  p(99)=1.8s 
+    dur_health.....................: avg=2.3s  min=1.12ms med=2.3s max=2.77s p(90)=2.37s p(95)=2.42s p(99)=2.43s
+    status_200.....................: 500   107.529911/s
+    status_other...................: 2     0.43012/s
+
+    HTTP
+    http_req_duration..............: avg=2.3s  min=1.12ms med=2.3s max=2.77s p(90)=2.37s p(95)=2.42s p(99)=2.43s
+      { expected_response:true }...: avg=2.31s min=1.8s   med=2.3s max=2.77s p(90)=2.37s p(95)=2.42s p(99)=2.43s
+    http_req_failed................: 0.39% 2 out of 502
+    http_reqs......................: 502   107.960031/s
+
+    EXECUTION
+    iteration_duration.............: avg=2.3s  min=3.04ms med=2.3s max=2.83s p(90)=2.37s p(95)=2.43s p(99)=2.43s
+    iterations.....................: 502   107.960031/s
+    vus............................: 250   min=250      max=250
+    vus_max........................: 250   min=250      max=250
+
+    NETWORK
+    data_received..................: 82 kB 18 kB/s
+    data_sent......................: 38 kB 8.2 kB/s
+
+
+

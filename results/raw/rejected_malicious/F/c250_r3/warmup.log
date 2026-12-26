@@ -1,0 +1,105 @@
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55926->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55938->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55939->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55943->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55946->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55929->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55951->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55944->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55945->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55960->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55956->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55959->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55964->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55930->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55971->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55981->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55979->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55980->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55996->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55978->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56004->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55999->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55998->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56022->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56002->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56012->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56034->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56037->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56027->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56030->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56001->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56038->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56036->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56003->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55973->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56026->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56032->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55966->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56033->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56011->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56015->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55970->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56024->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55982->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55995->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55949->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55965->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55932->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55967->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55933->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55972->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55994->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55993->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56000->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55990->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55989->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56018->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56019->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56016->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56023->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56017->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56021->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56013->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56029->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56014->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56009->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:55997->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56035->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56028->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56025->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56039->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56031->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56020->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56007->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56006->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56008->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56005->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:03+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56010->127.0.0.1:8090: read: connection reset by peer"
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_malicious......: 458     56.206574/s
+    dur_malicious........: avg=3.92s min=1.14ms med=4.02s max=8.14s p(90)=7.85s p(95)=8.07s p(99)=8.13s
+    status_400...........: 380     46.634275/s
+    status_other.........: 78      9.572299/s
+
+    HTTP
+    http_req_duration....: avg=3.92s min=1.14ms med=4.02s max=8.14s p(90)=7.85s p(95)=8.07s p(99)=8.13s
+    http_req_failed......: 100.00% 458 out of 458
+    http_reqs............: 458     56.206574/s
+
+    EXECUTION
+    iteration_duration...: avg=3.93s min=3.95ms med=4.02s max=8.14s p(90)=7.85s p(95)=8.07s p(99)=8.14s
+    iterations...........: 458     56.206574/s
+    vus..................: 38      min=38         max=250
+    vus_max..............: 250     min=250        max=250
+
+    NETWORK
+    data_received........: 65 kB   8.0 kB/s
+    data_sent............: 121 kB  15 kB/s
+
+
+

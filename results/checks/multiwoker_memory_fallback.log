@@ -1,0 +1,140 @@
+[guard_core.handlers.redis] 2026-12-26 19:26:09,729 - ERROR - Redis connection failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.handlers.redis] 2026-12-26 19:26:09,730 - ERROR - Redis connection failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.core.initialization] 2026-12-26 19:26:09,731 - ERROR - Redis unavailable during initialization: Redis connection failed
+Traceback (most recent call last):
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/connection.py", line 1106, in connect_check_health
+    await self._connect()
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/connection.py", line 1893, in _connect
+    reader, writer = await asyncio.open_connection(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        **self._connection_arguments()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "~/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/streams.py", line 48, in open_connection
+    transport, _ = await loop.create_connection(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        lambda: protocol, host, port, **kwds)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/base_events.py", line 1171, in create_connection
+    raise exceptions[0]
+  File "~/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/base_events.py", line 1146, in create_connection
+    sock = await self._connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+        exceptions, addrinfo, laddr_infos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/base_events.py", line 1045, in _connect_sock
+    await self.sock_connect(sock, address)
+  File "~/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/selector_events.py", line 645, in sock_connect
+    return await fut
+           ^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/selector_events.py", line 685, in _sock_connect_cb
+    raise OSError(err, f'Connect call failed {address}')
+ConnectionRefusedError: [Errno 61] Connect call failed ('127.0.0.1', 6390)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/.venv/lib/python3.13/site-packages/guard_core/handlers/redis_handler.py", line 152, in initialize
+    await new_redis.ping()
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/client.py", line 979, in execute_command
+    conn = self.connection or await pool.get_connection()
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/utils.py", line 365, in async_wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/connection.py", line 3340, in get_connection
+    await self.ensure_connection(connection)
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/connection.py", line 3381, in ensure_connection
+    await connection.connect()
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/connection.py", line 1075, in connect
+    await self.retry.call_with_retry(
+    ...<7 lines>...
+    )
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/retry.py", line 94, in call_with_retry
+    raise error
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/retry.py", line 74, in call_with_retry
+    return await do()
+           ^^^^^^^^^^
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/connection.py", line 1137, in connect_check_health
+    raise conn_error from e
+redis.exceptions.ConnectionError: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/.venv/lib/python3.13/site-packages/guard_core/core/initialization/_handler_initializer_steps.py", line 90, in _connect_redis
+    await self.redis_handler.initialize()
+  File "/workspace/.venv/lib/python3.13/site-packages/guard_core/handlers/redis_handler.py", line 179, in initialize
+    raise GuardRedisError(503, "Redis connection failed") from e
+guard_core.exceptions.GuardRedisError: Redis connection failed
+[guard_core.core.initialization] 2026-12-26 19:26:09,730 - ERROR - Redis unavailable during initialization: Redis connection failed
+Traceback (most recent call last):
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/connection.py", line 1106, in connect_check_health
+    await self._connect()
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/connection.py", line 1893, in _connect
+    reader, writer = await asyncio.open_connection(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        **self._connection_arguments()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "~/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/streams.py", line 48, in open_connection
+    transport, _ = await loop.create_connection(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        lambda: protocol, host, port, **kwds)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/base_events.py", line 1171, in create_connection
+    raise exceptions[0]
+  File "~/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/base_events.py", line 1146, in create_connection
+    sock = await self._connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+        exceptions, addrinfo, laddr_infos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/base_events.py", line 1045, in _connect_sock
+    await self.sock_connect(sock, address)
+  File "~/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/selector_events.py", line 645, in sock_connect
+    return await fut
+           ^^^^^^^^^
+  File "~/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/selector_events.py", line 685, in _sock_connect_cb
+    raise OSError(err, f'Connect call failed {address}')
+ConnectionRefusedError: [Errno 61] Connect call failed ('127.0.0.1', 6390)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/.venv/lib/python3.13/site-packages/guard_core/handlers/redis_handler.py", line 152, in initialize
+    await new_redis.ping()
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/client.py", line 979, in execute_command
+    conn = self.connection or await pool.get_connection()
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/utils.py", line 365, in async_wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/connection.py", line 3340, in get_connection
+    await self.ensure_connection(connection)
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/connection.py", line 3381, in ensure_connection
+    await connection.connect()
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/connection.py", line 1075, in connect
+    await self.retry.call_with_retry(
+    ...<7 lines>...
+    )
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/retry.py", line 94, in call_with_retry
+    raise error
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/retry.py", line 74, in call_with_retry
+    return await do()
+           ^^^^^^^^^^
+  File "/workspace/.venv/lib/python3.13/site-packages/redis/asyncio/connection.py", line 1137, in connect_check_health
+    raise conn_error from e
+redis.exceptions.ConnectionError: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/.venv/lib/python3.13/site-packages/guard_core/core/initialization/_handler_initializer_steps.py", line 90, in _connect_redis
+    await self.redis_handler.initialize()
+  File "/workspace/.venv/lib/python3.13/site-packages/guard_core/handlers/redis_handler.py", line 179, in initialize
+    raise GuardRedisError(503, "Redis connection failed") from e
+guard_core.exceptions.GuardRedisError: Redis connection failed
+[guard_core] 2026-12-26 19:26:09,741 - INFO - Security pipeline initialized with 14 checks: ['route_config', 'https_enforcement', 'request_size_content', 'required_headers', 'authentication', 'referrer', 'custom_validators', 'time_window', 'cloud_ip_refresh', 'ip_security', 'cloud_provider', 'user_agent', 'rate_limit', 'suspicious_activity'] (3 skipped)
+[guard_core] 2026-12-26 19:26:09,741 - INFO - Security pipeline initialized with 14 checks: ['route_config', 'https_enforcement', 'request_size_content', 'required_headers', 'authentication', 'referrer', 'custom_validators', 'time_window', 'cloud_ip_refresh', 'ip_security', 'cloud_provider', 'user_agent', 'rate_limit', 'suspicious_activity'] (3 skipped)

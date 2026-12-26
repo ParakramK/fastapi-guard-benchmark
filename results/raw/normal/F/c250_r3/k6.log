@@ -1,0 +1,44 @@
+time="2026-12-26T18:53:39+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:49774->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T18:53:39+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:49787->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T18:53:39+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:49779->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T18:53:39+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:49781->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T18:53:39+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:49780->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T18:53:39+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:49777->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T18:53:39+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:49785->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T18:53:39+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:49786->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T18:53:39+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:49778->127.0.0.1:8090: read: connection reset by peer"
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_get_data.................: 578    29.078782/s
+    count_health...................: 500    25.154656/s
+    count_post_data................: 222    11.168667/s
+    count_post_large...............: 23     1.157114/s
+    dur_get_data...................: avg=1.23s  min=51.08ms  med=1.34s    max=2.69s p(90)=2.65s  p(95)=2.66s  p(99)=2.68s 
+    dur_health.....................: avg=1.25s  min=3ms      med=109.5ms  max=3.03s p(90)=2.91s  p(95)=2.91s  p(99)=2.91s 
+    dur_post_data..................: avg=3.08s  min=51.44ms  med=98.49ms  max=7.8s  p(90)=7.74s  p(95)=7.75s  p(99)=7.79s 
+    dur_post_large.................: avg=11.69s min=124.27ms med=19.12s   max=19.2s p(90)=19.19s p(95)=19.19s p(99)=19.2s 
+    status_200.....................: 650    32.701053/s
+    status_500.....................: 664    33.405383/s
+    status_other...................: 9      0.452784/s
+
+    HTTP
+    http_req_duration..............: avg=1.73s  min=3ms      med=124.28ms max=19.2s p(90)=2.91s  p(95)=7.68s  p(99)=16.43s
+      { expected_response:true }...: avg=3.45s  min=1.28s    med=2.61s    max=19.2s p(90)=7.7s   p(95)=7.74s  p(99)=19.12s
+    http_req_failed................: 50.86% 673 out of 1323
+    http_reqs......................: 1323   66.559219/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.73s  min=5.79ms   med=124.33ms max=19.2s p(90)=2.91s  p(95)=7.68s  p(99)=16.43s
+    iterations.....................: 1323   66.559219/s
+    vus............................: 14     min=14          max=250
+    vus_max........................: 250    min=250         max=250
+
+    NETWORK
+    data_received..................: 2.0 MB 100 kB/s
+    data_sent......................: 1.2 MB 60 kB/s
+
+
+

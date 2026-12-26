@@ -1,0 +1,34 @@
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_get_data.................: 1399   349.718088/s
+    count_health...................: 934    233.478695/s
+    count_post_data................: 1398   349.468111/s
+    count_post_large...............: 932    232.978741/s
+    dur_get_data...................: avg=804.16µs min=577µs    med=730µs    max=3.77ms  p(90)=1.01ms  p(95)=1.14ms  p(99)=1.59ms 
+    dur_health.....................: avg=852.03µs min=608µs    med=733µs    max=27.94ms p(90)=1.05ms  p(95)=1.17ms  p(99)=1.97ms 
+    dur_post_data..................: avg=807.5µs  min=605µs    med=739µs    max=2.88ms  p(90)=1.02ms  p(95)=1.14ms  p(99)=1.56ms 
+    dur_post_large.................: avg=814.67µs min=582µs    med=741µs    max=3.55ms  p(90)=1.03ms  p(95)=1.16ms  p(99)=1.75ms 
+    status_200.....................: 5      1.249886/s
+    status_429.....................: 4658   1164.393749/s
+
+    HTTP
+    http_req_duration..............: avg=816.85µs min=577µs    med=736µs    max=27.94ms p(90)=1.03ms  p(95)=1.16ms  p(99)=1.65ms 
+      { expected_response:true }...: avg=6.98ms   min=1.17ms   med=1.93ms   max=27.94ms p(90)=17.69ms p(95)=22.82ms p(99)=26.92ms
+    http_req_failed................: 99.89% 4658 out of 4663
+    http_reqs......................: 4663   1165.643635/s
+
+    EXECUTION
+    iteration_duration.............: avg=853.57µs min=599.87µs med=767.91µs max=28.76ms p(90)=1.07ms  p(95)=1.21ms  p(99)=1.75ms 
+    iterations.....................: 4663   1165.643635/s
+    vus............................: 1      min=1            max=1
+    vus_max........................: 1      min=1            max=1
+
+    NETWORK
+    data_received..................: 871 kB 218 kB/s
+    data_sent......................: 43 MB  11 MB/s
+
+
+

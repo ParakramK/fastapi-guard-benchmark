@@ -1,0 +1,36 @@
+time="2026-12-26T18:52:18+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:52:18+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:52:18+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:52:18+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:52:18+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+time="2026-12-26T18:52:18+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": dial tcp 127.0.0.1:8090: connect: connection reset by peer"
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_get_data.................: 149    27.918442/s
+    count_health...................: 405    75.885699/s
+    dur_get_data...................: avg=1.58s min=1.01s   med=1.68s max=1.82s p(90)=1.77s p(95)=1.78s p(99)=1.82s
+    dur_health.....................: avg=2.31s min=0s      med=1.46s max=5.32s p(90)=5.12s p(95)=5.27s p(99)=5.32s
+    status_200.....................: 548    102.679908/s
+    status_other...................: 6      1.124233/s
+
+    HTTP
+    http_req_duration..............: avg=2.11s min=0s      med=1.61s max=5.32s p(90)=4.99s p(95)=5.23s p(99)=5.32s
+      { expected_response:true }...: avg=2.13s min=124.7ms med=1.61s max=5.32s p(90)=5s    p(95)=5.23s p(99)=5.32s
+    http_req_failed................: 1.08%  6 out of 554
+    http_reqs......................: 554    103.804141/s
+
+    EXECUTION
+    iteration_duration.............: avg=2.11s min=1.11ms  med=1.61s max=5.33s p(90)=4.99s p(95)=5.23s p(99)=5.32s
+    iterations.....................: 554    103.804141/s
+    vus............................: 60     min=60       max=250
+    vus_max........................: 250    min=250      max=250
+
+    NETWORK
+    data_received..................: 969 kB 182 kB/s
+    data_sent......................: 42 kB  7.9 kB/s
+
+
+

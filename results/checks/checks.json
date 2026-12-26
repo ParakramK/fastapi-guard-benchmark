@@ -1,0 +1,294 @@
+{
+  "checks": [
+    {
+      "actual": {
+        "get_data": 200,
+        "health": 200,
+        "large_post": 200,
+        "legit_text": 200,
+        "malicious": 200,
+        "small_post": 200
+      },
+      "expected": {
+        "get_data": 200,
+        "health": 200,
+        "large_post": 200,
+        "legit_text": 200,
+        "malicious": 200,
+        "small_post": 200
+      },
+      "name": "functional_A",
+      "passed": true
+    },
+    {
+      "actual": {
+        "get_data": 200,
+        "health": 200,
+        "large_post": 200,
+        "legit_text": 200,
+        "malicious": 200,
+        "small_post": 200
+      },
+      "expected": {
+        "get_data": 200,
+        "health": 200,
+        "large_post": 200,
+        "legit_text": 200,
+        "malicious": 200,
+        "small_post": 200
+      },
+      "name": "functional_B",
+      "passed": true
+    },
+    {
+      "actual": {
+        "get_data": 200,
+        "health": 200,
+        "large_post": 200,
+        "legit_text": 200,
+        "malicious": 200,
+        "small_post": 200
+      },
+      "expected": {
+        "get_data": 200,
+        "health": 200,
+        "large_post": 200,
+        "legit_text": 200,
+        "malicious": 200,
+        "small_post": 200
+      },
+      "name": "functional_C",
+      "passed": true
+    },
+    {
+      "actual": {
+        "get_data": 200,
+        "health": 200,
+        "large_post": 200,
+        "legit_text": 200,
+        "malicious": 400,
+        "small_post": 200
+      },
+      "detail": {
+        "rejection_body": {
+          "malicious": "Suspicious activity detected"
+        }
+      },
+      "expected": {
+        "get_data": 200,
+        "health": 200,
+        "large_post": 200,
+        "legit_text": 200,
+        "malicious": 400,
+        "small_post": 200
+      },
+      "name": "functional_E",
+      "passed": true
+    },
+    {
+      "actual": {
+        "get_data": 200,
+        "health": 200,
+        "large_post": 200,
+        "legit_text": 200,
+        "malicious": 400,
+        "small_post": 200
+      },
+      "detail": {
+        "rejection_body": {
+          "malicious": "Suspicious activity detected"
+        }
+      },
+      "expected": {
+        "get_data": 200,
+        "health": 200,
+        "large_post": 200,
+        "legit_text": 200,
+        "malicious": 400,
+        "small_post": 200
+      },
+      "name": "functional_F",
+      "passed": true
+    },
+    {
+      "actual": {
+        "get_data": 200,
+        "health": 200,
+        "large_post": 200,
+        "legit_text": 200,
+        "malicious": 400,
+        "small_post": 200
+      },
+      "detail": {
+        "rejection_body": {
+          "malicious": "Suspicious activity detected"
+        }
+      },
+      "expected": {
+        "get_data": 200,
+        "health": 200,
+        "large_post": 200,
+        "legit_text": 200,
+        "malicious": 400,
+        "small_post": 200
+      },
+      "name": "functional_G",
+      "passed": true
+    },
+    {
+      "actual": 403,
+      "detail": {
+        "body": "Forbidden"
+      },
+      "expected": 403,
+      "name": "ip_blacklist_deny_403",
+      "passed": true
+    },
+    {
+      "actual": [
+        200,
+        200,
+        200,
+        429,
+        429,
+        429
+      ],
+      "expected": [
+        200,
+        200,
+        200,
+        429,
+        429,
+        429
+      ],
+      "name": "redis_rate_limit_3_per_60s",
+      "passed": true
+    },
+    {
+      "actual": 429,
+      "detail": {
+        "body": "Too many requests"
+      },
+      "expected": 429,
+      "name": "rate_limit_429_body_recorded",
+      "passed": true
+    },
+    {
+      "actual": {
+        "200": 5,
+        "429": 25
+      },
+      "expected": "exactly 5 accepted across 2 workers",
+      "name": "multiworker_redis_shared_limit",
+      "passed": true
+    },
+    {
+      "actual": {
+        "200": 10,
+        "429": 30,
+        "5xx": 0
+      },
+      "expected": "no 5xx; accepted <= 10 (2 workers x 5); 429 for the rest",
+      "name": "fail_open_memory_fallback_2_workers",
+      "passed": true
+    },
+    {
+      "actual": [
+        503,
+        503,
+        503
+      ],
+      "expected": "requests rejected (5xx, no 200)",
+      "name": "cold_start_redis_down_fail_closed",
+      "passed": true
+    },
+    {
+      "actual": [
+        200,
+        200,
+        200,
+        429,
+        429
+      ],
+      "expected": "[200, 200, 200, 429, 429]",
+      "name": "cold_start_redis_down_fail_open",
+      "passed": true
+    },
+    {
+      "actual": {
+        "outage": [
+          {
+            "seconds": 0.021,
+            "status": 500
+          },
+          {
+            "seconds": 0.018,
+            "status": 500
+          },
+          {
+            "seconds": 0.018,
+            "status": 500
+          }
+        ],
+        "warm_code": 200
+      },
+      "expected": "warmup request 200, then 5xx/error while Redis is down",
+      "name": "warm_outage_redis_down_fail_closed_D",
+      "passed": true
+    },
+    {
+      "actual": [
+        200
+      ],
+      "expected": "200 after Redis returns",
+      "name": "warm_outage_recovery_D",
+      "passed": true
+    },
+    {
+      "actual": {
+        "outage": [
+          {
+            "seconds": 0.019,
+            "status": 500
+          },
+          {
+            "seconds": 0.019,
+            "status": 500
+          },
+          {
+            "seconds": 0.019,
+            "status": 500
+          }
+        ],
+        "warm_code": 200
+      },
+      "expected": "warmup request 200, then 5xx/error while Redis is down",
+      "name": "warm_outage_redis_down_fail_closed_F",
+      "passed": true
+    },
+    {
+      "actual": [
+        200
+      ],
+      "expected": "200 after Redis returns",
+      "name": "warm_outage_recovery_F",
+      "passed": true
+    },
+    {
+      "actual": {
+        "codes": [
+          200,
+          200,
+          200,
+          429,
+          429
+        ],
+        "warm_code": 200
+      },
+      "expected": "no 5xx; in-memory window rejects after 3 requests",
+      "name": "warm_outage_redis_down_fail_open",
+      "passed": true
+    }
+  ],
+  "elapsed_seconds": 19.01
+}

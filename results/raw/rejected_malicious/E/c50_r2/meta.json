@@ -1,0 +1,159 @@
+{
+  "accepted_requests": 0,
+  "app_cpu_pct_one_core": 102.777,
+  "app_cpu_seconds": 8.7089,
+  "app_cpu_us_per_request": 19353.153,
+  "app_rss_before_mb": 77.922,
+  "app_rss_mean_mb": 78.503,
+  "app_rss_peak_mb": 78.844,
+  "concurrency": 50,
+  "config": "E",
+  "effective_measured_seconds": 8.4736,
+  "env_overrides": {},
+  "error_rate": 0.0,
+  "event_loop_lag": {
+    "max_ms": 68.6517,
+    "mean_ms": 23.2651,
+    "p95_ms": 55.4731,
+    "windows": [
+      {
+        "max_ms": 68.6517,
+        "mean_ms": 18.4905,
+        "p95_ms": 48.1404,
+        "samples": 29,
+        "ts": 1798291577.757812,
+        "window_end": 1798291577.757813,
+        "window_start": 1798291576.7277172
+      },
+      {
+        "max_ms": 56.8188,
+        "mean_ms": 30.8554,
+        "p95_ms": 55.4731,
+        "samples": 22,
+        "ts": 1798291578.8043299,
+        "window_end": 1798291578.8043299,
+        "window_start": 1798291577.758192
+      },
+      {
+        "max_ms": 55.3355,
+        "mean_ms": 27.3178,
+        "p95_ms": 52.3527,
+        "samples": 25,
+        "ts": 1798291579.8508139,
+        "window_end": 1798291579.8508139,
+        "window_start": 1798291578.804606
+      },
+      {
+        "max_ms": 49.2289,
+        "mean_ms": 32.2341,
+        "p95_ms": 43.142,
+        "samples": 21,
+        "ts": 1798291580.897938,
+        "window_end": 1798291580.897938,
+        "window_start": 1798291579.85109
+      },
+      {
+        "max_ms": 45.818,
+        "mean_ms": 24.2095,
+        "p95_ms": 40.0472,
+        "samples": 27,
+        "ts": 1798291581.930729,
+        "window_end": 1798291581.930729,
+        "window_start": 1798291580.898229
+      },
+      {
+        "max_ms": 55.1534,
+        "mean_ms": 25.9302,
+        "p95_ms": 53.4635,
+        "samples": 25,
+        "ts": 1798291582.94335,
+        "window_end": 1798291582.94335,
+        "window_start": 1798291581.9310012
+      },
+      {
+        "max_ms": 46.306,
+        "mean_ms": 26.7152,
+        "p95_ms": 36.5197,
+        "samples": 23,
+        "ts": 1798291583.969704,
+        "window_end": 1798291583.969704,
+        "window_start": 1798291582.943616
+      },
+      {
+        "max_ms": 45.8377,
+        "mean_ms": 31.5197,
+        "p95_ms": 45.8377,
+        "samples": 20,
+        "ts": 1798291585.0000992,
+        "window_end": 1798291585.0000992,
+        "window_start": 1798291583.969959
+      },
+      {
+        "max_ms": 36.0608,
+        "mean_ms": 6.8963,
+        "p95_ms": 34.0572,
+        "samples": 40,
+        "ts": 1798291586.019043,
+        "window_end": 1798291586.019043,
+        "window_start": 1798291585.000402
+      }
+    ]
+  },
+  "finished_at": 1798291585.889098,
+  "http_requests_per_second": 53.106,
+  "http_requests_per_second_wall": 50.035,
+  "k6": {
+    "dropped_iterations": 0,
+    "http_rate": 53.10629957546824,
+    "http_req_duration": {
+      "avg_ms": 938.1084,
+      "max_ms": 981.271,
+      "med_ms": 939.042,
+      "min_ms": 827.268,
+      "p90_ms": 960.9971,
+      "p95_ms": 966.5083,
+      "p99_ms": 973.2417
+    },
+    "http_req_failed_rate": 0.0,
+    "http_requests": 450,
+    "iterations": 450,
+    "kind_stats": {
+      "malicious": {
+        "avg_ms": 938.1084,
+        "count": 450,
+        "max_ms": 981.271,
+        "med_ms": 939.042,
+        "p90_ms": 960.9971,
+        "p95_ms": 966.5083,
+        "p99_ms": 973.2417
+      }
+    }
+  },
+  "k6_cpu_pct_one_core": 2.241,
+  "k6_cpu_seconds": 0.2015,
+  "measured_seconds": 8,
+  "measured_wall_seconds": 8.9937,
+  "mode": "malicious",
+  "note": "expected 400 from penetration detection",
+  "port": 8090,
+  "redis": {
+    "enabled": false
+  },
+  "redis_url": null,
+  "rejected_4xx_requests": 450,
+  "repeat": 2,
+  "server_error_requests": 0,
+  "started_at": 1798291570.979728,
+  "startup_seconds": 0.653,
+  "status_counts": {
+    "200": 0,
+    "400": 450,
+    "403": 0,
+    "429": 0,
+    "500": 0,
+    "other": 0
+  },
+  "suite": "rejected_malicious",
+  "warmup_seconds": 4,
+  "workers": 1
+}

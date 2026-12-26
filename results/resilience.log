@@ -1,0 +1,20 @@
+[PASS] functional_A: expected={'small_post': 200, 'large_post': 200, 'legit_text': 200, 'malicious': 200, 'get_data': 200, 'health': 200} actual={'small_post': 200, 'large_post': 200, 'legit_text': 200, 'malicious': 200, 'get_data': 200, 'health': 200}
+[PASS] functional_B: expected={'small_post': 200, 'large_post': 200, 'legit_text': 200, 'malicious': 200, 'get_data': 200, 'health': 200} actual={'small_post': 200, 'large_post': 200, 'legit_text': 200, 'malicious': 200, 'get_data': 200, 'health': 200}
+[PASS] functional_C: expected={'small_post': 200, 'large_post': 200, 'legit_text': 200, 'malicious': 200, 'get_data': 200, 'health': 200} actual={'small_post': 200, 'large_post': 200, 'legit_text': 200, 'malicious': 200, 'get_data': 200, 'health': 200}
+[PASS] functional_E: expected={'small_post': 200, 'large_post': 200, 'legit_text': 200, 'malicious': 400, 'get_data': 200, 'health': 200} actual={'small_post': 200, 'large_post': 200, 'legit_text': 200, 'malicious': 400, 'get_data': 200, 'health': 200}
+[PASS] functional_F: expected={'small_post': 200, 'large_post': 200, 'legit_text': 200, 'malicious': 400, 'get_data': 200, 'health': 200} actual={'small_post': 200, 'large_post': 200, 'legit_text': 200, 'malicious': 400, 'get_data': 200, 'health': 200}
+[PASS] functional_G: expected={'small_post': 200, 'large_post': 200, 'legit_text': 200, 'malicious': 400, 'get_data': 200, 'health': 200} actual={'small_post': 200, 'large_post': 200, 'legit_text': 200, 'malicious': 400, 'get_data': 200, 'health': 200}
+[PASS] ip_blacklist_deny_403: expected=403 actual=403
+[PASS] redis_rate_limit_3_per_60s: expected=[200, 200, 200, 429, 429, 429] actual=[200, 200, 200, 429, 429, 429]
+[PASS] rate_limit_429_body_recorded: expected=429 actual=429
+[PASS] multiworker_redis_shared_limit: expected=exactly 5 accepted across 2 workers actual={'200': 5, '429': 25}
+[PASS] fail_open_memory_fallback_2_workers: expected=no 5xx; accepted <= 10 (2 workers x 5); 429 for the rest actual={'200': 10, '429': 30, '5xx': 0}
+[PASS] cold_start_redis_down_fail_closed: expected=requests rejected (5xx, no 200) actual=[503, 503, 503]
+[PASS] cold_start_redis_down_fail_open: expected=[200, 200, 200, 429, 429] actual=[200, 200, 200, 429, 429]
+[PASS] warm_outage_redis_down_fail_closed_D: expected=warmup request 200, then 5xx/error while Redis is down actual={'warm_code': 200, 'outage': [{'status': 500, 'seconds': 0.021}, {'status': 500, 'seconds': 0.018}, {'status': 500, 'seconds': 0.018}]}
+[PASS] warm_outage_recovery_D: expected=200 after Redis returns actual=[200]
+[PASS] warm_outage_redis_down_fail_closed_F: expected=warmup request 200, then 5xx/error while Redis is down actual={'warm_code': 200, 'outage': [{'status': 500, 'seconds': 0.019}, {'status': 500, 'seconds': 0.019}, {'status': 500, 'seconds': 0.019}]}
+[PASS] warm_outage_recovery_F: expected=200 after Redis returns actual=[200]
+[PASS] warm_outage_redis_down_fail_open: expected=no 5xx; in-memory window rejects after 3 requests actual={'warm_code': 200, 'codes': [200, 200, 200, 429, 429]}
+
+18/18 checks passed; wrote /workspace/results/checks/checks.json

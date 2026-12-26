@@ -1,0 +1,240 @@
+{
+  "accepted_requests": 16512,
+  "app_cpu_pct_one_core": 99.985,
+  "app_cpu_seconds": 8.0435,
+  "app_cpu_us_per_request": 487.13,
+  "app_rss_before_mb": 88.953,
+  "app_rss_mean_mb": 90.222,
+  "app_rss_peak_mb": 90.391,
+  "concurrency": 50,
+  "config": "D",
+  "effective_measured_seconds": 8.0447,
+  "env_overrides": {},
+  "error_rate": 0.0,
+  "event_loop_lag": {
+    "max_ms": 30.1033,
+    "mean_ms": 4.5683,
+    "p95_ms": 8.7031,
+    "windows": [
+      {
+        "max_ms": 26.2813,
+        "mean_ms": 2.8165,
+        "p95_ms": 6.0019,
+        "samples": 49,
+        "ts": 1798290045.649125,
+        "window_end": 1798290045.649125,
+        "window_start": 1798290044.640727
+      },
+      {
+        "max_ms": 13.714,
+        "mean_ms": 4.793,
+        "p95_ms": 6.9267,
+        "samples": 50,
+        "ts": 1798290046.649625,
+        "window_end": 1798290046.649625,
+        "window_start": 1798290045.649368
+      },
+      {
+        "max_ms": 8.6091,
+        "mean_ms": 4.6428,
+        "p95_ms": 7.3138,
+        "samples": 50,
+        "ts": 1798290047.653058,
+        "window_end": 1798290047.653058,
+        "window_start": 1798290046.6503181
+      },
+      {
+        "max_ms": 26.9486,
+        "mean_ms": 5.3335,
+        "p95_ms": 8.7031,
+        "samples": 49,
+        "ts": 1798290048.6562612,
+        "window_end": 1798290048.656262,
+        "window_start": 1798290047.6532822
+      },
+      {
+        "max_ms": 23.537,
+        "mean_ms": 5.0101,
+        "p95_ms": 7.8608,
+        "samples": 49,
+        "ts": 1798290049.6598558,
+        "window_end": 1798290049.6598558,
+        "window_start": 1798290048.656476
+      },
+      {
+        "max_ms": 17.0691,
+        "mean_ms": 5.1086,
+        "p95_ms": 7.7149,
+        "samples": 50,
+        "ts": 1798290050.660492,
+        "window_end": 1798290050.6604931,
+        "window_start": 1798290049.660078
+      },
+      {
+        "max_ms": 30.1033,
+        "mean_ms": 5.3434,
+        "p95_ms": 8.4979,
+        "samples": 49,
+        "ts": 1798290051.667464,
+        "window_end": 1798290051.667464,
+        "window_start": 1798290050.6607301
+      },
+      {
+        "max_ms": 18.1983,
+        "mean_ms": 5.5159,
+        "p95_ms": 7.5092,
+        "samples": 50,
+        "ts": 1798290052.6701708,
+        "window_end": 1798290052.6701708,
+        "window_start": 1798290051.6677
+      },
+      {
+        "max_ms": 19.094,
+        "mean_ms": 3.442,
+        "p95_ms": 7.4391,
+        "samples": 51,
+        "ts": 1798290053.686197,
+        "window_end": 1798290053.686197,
+        "window_start": 1798290052.670413
+      },
+      {
+        "max_ms": 1.1478,
+        "mean_ms": 0.97,
+        "p95_ms": 1.1478,
+        "samples": 12,
+        "ts": 1798290053.939988,
+        "window_end": 1798290053.939988,
+        "window_start": 1798290053.68665
+      }
+    ]
+  },
+  "finished_at": 1798290053.7101598,
+  "http_requests_per_second": 2052.524,
+  "http_requests_per_second_wall": 1935.421,
+  "k6": {
+    "dropped_iterations": 0,
+    "http_rate": 2052.5235710180987,
+    "http_req_duration": {
+      "avg_ms": 24.2597,
+      "max_ms": 73.936,
+      "med_ms": 22.44,
+      "min_ms": 12.375,
+      "p90_ms": 33.2159,
+      "p95_ms": 34.8348,
+      "p99_ms": 50.0318
+    },
+    "http_req_failed_rate": 0.0,
+    "http_requests": 16512,
+    "iterations": 16512,
+    "kind_stats": {
+      "get_data": {
+        "avg_ms": 19.7298,
+        "count": 4950,
+        "max_ms": 47.159,
+        "med_ms": 19.4685,
+        "p90_ms": 20.776,
+        "p95_ms": 21.2326,
+        "p99_ms": 44.579
+      },
+      "health": {
+        "avg_ms": 21.542,
+        "count": 3319,
+        "max_ms": 73.936,
+        "med_ms": 20.199,
+        "p90_ms": 23.9954,
+        "p95_ms": 26.3029,
+        "p99_ms": 48.2958
+      },
+      "post_data": {
+        "avg_ms": 25.466,
+        "count": 4950,
+        "max_ms": 61.755,
+        "med_ms": 24.056,
+        "p90_ms": 28.2509,
+        "p95_ms": 33.2809,
+        "p99_ms": 52.0907
+      },
+      "post_large": {
+        "avg_ms": 31.9949,
+        "count": 3293,
+        "max_ms": 64.479,
+        "med_ms": 32.286,
+        "p90_ms": 35.3662,
+        "p95_ms": 36.1048,
+        "p99_ms": 53.0969
+      }
+    }
+  },
+  "k6_cpu_pct_one_core": 33.459,
+  "k6_cpu_seconds": 2.8545,
+  "measured_seconds": 8,
+  "measured_wall_seconds": 8.5315,
+  "mode": "normal",
+  "note": "",
+  "port": 8090,
+  "redis": {
+    "connected_clients_after": 51,
+    "enabled": true,
+    "evalsha_calls": 16512,
+    "evalsha_per_request": 1.0,
+    "evalsha_usec_per_call": 26.249,
+    "get_calls": 16512,
+    "get_per_request": 1.0,
+    "get_usec_per_call": 0.953,
+    "latency_percentiles_usec": {
+      "evalsha": {
+        "p50": 20.095,
+        "p99": 113.151,
+        "p99.9": 220.159
+      },
+      "expire": {
+        "p50": 1.003,
+        "p99": 13.055,
+        "p99.9": 36.095
+      },
+      "get": {
+        "p50": 1.003,
+        "p99": 4.015,
+        "p99.9": 51.199
+      },
+      "zadd": {
+        "p50": 3.007,
+        "p99": 40.191,
+        "p99.9": 117.247
+      },
+      "zremrangebyscore": {
+        "p50": 1.003,
+        "p99": 22.015,
+        "p99.9": 49.151
+      }
+    },
+    "rate_key_memory_bytes": 1899942,
+    "rate_key_ttl_seconds": 119,
+    "rate_key_zcard_after": 16512,
+    "redis_cpu_pct_one_core": 13.918,
+    "redis_cpu_seconds": 1.1197,
+    "redis_ops_per_request": 2.0,
+    "total_commands_delta": 99105,
+    "used_memory_after_bytes": 4181496,
+    "used_memory_before_bytes": 2010784,
+    "used_memory_delta_bytes": 2170712,
+    "used_memory_rss_bytes": 10391552
+  },
+  "redis_url": "redis://127.0.0.1:6390/0",
+  "rejected_4xx_requests": 0,
+  "repeat": 3,
+  "server_error_requests": 0,
+  "started_at": 1798290040.014843,
+  "startup_seconds": 0.603,
+  "status_counts": {
+    "200": 16512,
+    "400": 0,
+    "403": 0,
+    "429": 0,
+    "500": 0,
+    "other": 0
+  },
+  "suite": "normal",
+  "warmup_seconds": 4,
+  "workers": 1
+}

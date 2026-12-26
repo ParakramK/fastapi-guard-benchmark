@@ -1,0 +1,240 @@
+{
+  "accepted_requests": 16449,
+  "app_cpu_pct_one_core": 99.902,
+  "app_cpu_seconds": 8.0167,
+  "app_cpu_us_per_request": 487.367,
+  "app_rss_before_mb": 89.281,
+  "app_rss_mean_mb": 91.237,
+  "app_rss_peak_mb": 91.766,
+  "concurrency": 50,
+  "config": "D",
+  "effective_measured_seconds": 8.0246,
+  "env_overrides": {},
+  "error_rate": 0.0,
+  "event_loop_lag": {
+    "max_ms": 31.7872,
+    "mean_ms": 4.5436,
+    "p95_ms": 9.4425,
+    "windows": [
+      {
+        "max_ms": 8.9956,
+        "mean_ms": 2.4083,
+        "p95_ms": 6.3464,
+        "samples": 50,
+        "ts": 1798289676.0284622,
+        "window_end": 1798289676.0284622,
+        "window_start": 1798289675.027282
+      },
+      {
+        "max_ms": 26.9181,
+        "mean_ms": 5.2521,
+        "p95_ms": 8.4705,
+        "samples": 49,
+        "ts": 1798289677.036134,
+        "window_end": 1798289677.036135,
+        "window_start": 1798289676.0286798
+      },
+      {
+        "max_ms": 18.8489,
+        "mean_ms": 5.3354,
+        "p95_ms": 7.7293,
+        "samples": 51,
+        "ts": 1798289678.055836,
+        "window_end": 1798289678.055836,
+        "window_start": 1798289677.03637
+      },
+      {
+        "max_ms": 24.749,
+        "mean_ms": 4.9404,
+        "p95_ms": 7.1127,
+        "samples": 49,
+        "ts": 1798289679.057825,
+        "window_end": 1798289679.057825,
+        "window_start": 1798289678.056054
+      },
+      {
+        "max_ms": 19.0874,
+        "mean_ms": 4.9187,
+        "p95_ms": 7.1356,
+        "samples": 51,
+        "ts": 1798289680.076443,
+        "window_end": 1798289680.076443,
+        "window_start": 1798289679.058063
+      },
+      {
+        "max_ms": 20.1073,
+        "mean_ms": 5.1402,
+        "p95_ms": 6.6235,
+        "samples": 49,
+        "ts": 1798289681.07811,
+        "window_end": 1798289681.07811,
+        "window_start": 1798289680.07666
+      },
+      {
+        "max_ms": 31.7872,
+        "mean_ms": 5.6463,
+        "p95_ms": 9.4425,
+        "samples": 49,
+        "ts": 1798289682.089034,
+        "window_end": 1798289682.089034,
+        "window_start": 1798289681.078319
+      },
+      {
+        "max_ms": 24.2101,
+        "mean_ms": 5.2653,
+        "p95_ms": 9.0138,
+        "samples": 49,
+        "ts": 1798289683.0945122,
+        "window_end": 1798289683.0945122,
+        "window_start": 1798289682.089279
+      },
+      {
+        "max_ms": 7.0871,
+        "mean_ms": 2.9828,
+        "p95_ms": 6.5627,
+        "samples": 51,
+        "ts": 1798289684.1100721,
+        "window_end": 1798289684.1100721,
+        "window_start": 1798289683.094742
+      },
+      {
+        "max_ms": 1.1015,
+        "mean_ms": 1.0098,
+        "p95_ms": 1.1015,
+        "samples": 13,
+        "ts": 1798289684.3732202,
+        "window_end": 1798289684.3732202,
+        "window_start": 1798289684.110249
+      }
+    ]
+  },
+  "finished_at": 1798289684.126014,
+  "http_requests_per_second": 2049.822,
+  "http_requests_per_second_wall": 1926.173,
+  "k6": {
+    "dropped_iterations": 0,
+    "http_rate": 2049.8215425290305,
+    "http_req_duration": {
+      "avg_ms": 24.3248,
+      "max_ms": 62.64,
+      "med_ms": 22.653,
+      "min_ms": 13.892,
+      "p90_ms": 31.7476,
+      "p95_ms": 33.6432,
+      "p99_ms": 56.5776
+    },
+    "http_req_failed_rate": 0.0,
+    "http_requests": 16449,
+    "iterations": 16449,
+    "kind_stats": {
+      "get_data": {
+        "avg_ms": 19.629,
+        "count": 4950,
+        "max_ms": 49.427,
+        "med_ms": 19.471,
+        "p90_ms": 21.2663,
+        "p95_ms": 21.9459,
+        "p99_ms": 24.0758
+      },
+      "health": {
+        "avg_ms": 21.6792,
+        "count": 3300,
+        "max_ms": 54.341,
+        "med_ms": 20.9055,
+        "p90_ms": 23.7722,
+        "p95_ms": 25.5633,
+        "p99_ms": 49.6611
+      },
+      "post_data": {
+        "avg_ms": 25.7736,
+        "count": 4949,
+        "max_ms": 61.307,
+        "med_ms": 24.463,
+        "p90_ms": 30.4834,
+        "p95_ms": 32.3948,
+        "p99_ms": 50.2684
+      },
+      "post_large": {
+        "avg_ms": 31.9571,
+        "count": 3250,
+        "max_ms": 62.64,
+        "med_ms": 30.8755,
+        "p90_ms": 34.5672,
+        "p95_ms": 41.1031,
+        "p99_ms": 61.3645
+      }
+    }
+  },
+  "k6_cpu_pct_one_core": 34.085,
+  "k6_cpu_seconds": 2.9107,
+  "measured_seconds": 8,
+  "measured_wall_seconds": 8.5397,
+  "mode": "normal",
+  "note": "",
+  "port": 8090,
+  "redis": {
+    "connected_clients_after": 51,
+    "enabled": true,
+    "evalsha_calls": 16449,
+    "evalsha_per_request": 1.0,
+    "evalsha_usec_per_call": 25.923,
+    "get_calls": 16449,
+    "get_per_request": 1.0,
+    "get_usec_per_call": 0.95,
+    "latency_percentiles_usec": {
+      "evalsha": {
+        "p50": 19.071,
+        "p99": 110.079,
+        "p99.9": 204.799
+      },
+      "expire": {
+        "p50": 1.003,
+        "p99": 14.015,
+        "p99.9": 39.167
+      },
+      "get": {
+        "p50": 1.003,
+        "p99": 3.007,
+        "p99.9": 56.063
+      },
+      "zadd": {
+        "p50": 3.007,
+        "p99": 44.031,
+        "p99.9": 111.103
+      },
+      "zremrangebyscore": {
+        "p50": 1.003,
+        "p99": 23.039,
+        "p99.9": 50.175
+      }
+    },
+    "rate_key_memory_bytes": 2157380,
+    "rate_key_ttl_seconds": 119,
+    "rate_key_zcard_after": 16449,
+    "redis_cpu_pct_one_core": 13.834,
+    "redis_cpu_seconds": 1.1101,
+    "redis_ops_per_request": 2.0,
+    "total_commands_delta": 98751,
+    "used_memory_after_bytes": 4188808,
+    "used_memory_before_bytes": 1930280,
+    "used_memory_delta_bytes": 2258528,
+    "used_memory_rss_bytes": 10153984
+  },
+  "redis_url": "redis://127.0.0.1:6390/0",
+  "rejected_4xx_requests": 0,
+  "repeat": 1,
+  "server_error_requests": 0,
+  "started_at": 1798289670.5216482,
+  "startup_seconds": 0.489,
+  "status_counts": {
+    "200": 16449,
+    "400": 0,
+    "403": 0,
+    "429": 0,
+    "500": 0,
+    "other": 0
+  },
+  "suite": "normal",
+  "warmup_seconds": 4,
+  "workers": 1
+}

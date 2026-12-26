@@ -1,0 +1,23 @@
+[guard_core.handlers.redis] 2026-12-26 18:33:59,932 - INFO - Redis connection established
+[guard_core.handlers.ratelimit] 2026-12-26 18:33:59,933 - INFO - Rate limiting Lua script loaded successfully
+[guard_core] 2026-12-26 18:33:59,933 - INFO - Security pipeline initialized with 14 checks: ['route_config', 'https_enforcement', 'request_size_content', 'required_headers', 'authentication', 'referrer', 'custom_validators', 'time_window', 'cloud_ip_refresh', 'ip_security', 'cloud_provider', 'user_agent', 'rate_limit', 'suspicious_activity'] (3 skipped)
+[guard_core] 2026-12-26 18:34:08,917 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:08,959 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:08,994 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:09,019 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:09,041 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:09,064 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:09,094 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:09,119 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:09,145 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:09,167 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:18,434 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:18,462 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:18,491 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:18,515 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:18,538 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:18,562 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:18,588 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:18,611 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:18,636 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned
+[guard_core] 2026-12-26 18:34:18,660 - WARNING - detection_max_scan_values (512) reached for client 127.0.0.1; remaining request values are not scanned

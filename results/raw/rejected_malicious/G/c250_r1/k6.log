@@ -1,0 +1,34 @@
+time="2026-12-26T19:15:33+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:54929->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:15:33+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:54932->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:15:33+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:54928->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:15:33+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:54931->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:15:33+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:54935->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:15:33+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:54933->127.0.0.1:8090: read: connection reset by peer"
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_malicious......: 1147    104.668326/s
+    dur_malicious........: avg=2.33s min=3.29ms med=106.22ms max=5.8s  p(90)=5.36s p(95)=5.72s p(99)=5.78s
+    status_400...........: 500     45.626995/s
+    status_500...........: 641     58.493807/s
+    status_other.........: 6       0.547524/s
+
+    HTTP
+    http_req_duration....: avg=2.33s min=3.29ms med=106.22ms max=5.8s  p(90)=5.36s p(95)=5.72s p(99)=5.78s
+    http_req_failed......: 100.00% 1147 out of 1147
+    http_reqs............: 1147    104.668326/s
+
+    EXECUTION
+    iteration_duration...: avg=2.33s min=6.41ms med=106.25ms max=5.81s p(90)=5.36s p(95)=5.72s p(99)=5.78s
+    iterations...........: 1147    104.668326/s
+    vus..................: 250     min=250          max=250
+    vus_max..............: 250     min=250          max=250
+
+    NETWORK
+    data_received........: 197 kB  18 kB/s
+    data_sent............: 302 kB  28 kB/s
+
+
+

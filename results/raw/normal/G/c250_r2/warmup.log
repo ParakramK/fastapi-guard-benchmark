@@ -1,0 +1,29 @@
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_get_data.................: 188    33.897394/s
+    count_health...................: 389    70.138758/s
+    dur_get_data...................: avg=1.38s min=872.92ms med=1.39s max=2.11s p(90)=1.63s p(95)=1.64s p(99)=2.09s
+    dur_health.....................: avg=2.45s min=110.51ms med=1.56s max=5.53s p(90)=5.34s p(95)=5.48s p(99)=5.53s
+    status_200.....................: 577    104.036152/s
+
+    HTTP
+    http_req_duration..............: avg=2.1s  min=110.51ms med=1.47s max=5.53s p(90)=5.18s p(95)=5.43s p(99)=5.53s
+      { expected_response:true }...: avg=2.1s  min=110.51ms med=1.47s max=5.53s p(90)=5.18s p(95)=5.43s p(99)=5.53s
+    http_req_failed................: 0.00%  0 out of 577
+    http_reqs......................: 577    104.036152/s
+
+    EXECUTION
+    iteration_duration.............: avg=2.1s  min=111.01ms med=1.47s max=5.54s p(90)=5.18s p(95)=5.43s p(99)=5.53s
+    iterations.....................: 577    104.036152/s
+    vus............................: 107    min=107      max=250
+    vus_max........................: 250    min=250      max=250
+
+    NETWORK
+    data_received..................: 1.2 MB 218 kB/s
+    data_sent......................: 44 kB  8.0 kB/s
+
+
+

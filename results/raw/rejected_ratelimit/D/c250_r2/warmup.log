@@ -1,0 +1,130 @@
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:64997->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:64999->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65000->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65003->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65017->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65021->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65014->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65024->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65028->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65025->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65015->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65026->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65036->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65023->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65042->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65005->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65049->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65041->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65007->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65056->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65065->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65068->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65078->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65086->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65087->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65085->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65096->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65093->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65108->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65110->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65112->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65115->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65114->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65107->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65109->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65119->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65111->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65129->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65136->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65117->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65138->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65135->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65132->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65127->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65124->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65059->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65083->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65133->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65139->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65137->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65128->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65125->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65134->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65130->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65121->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65122->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65084->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65098->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65113->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65067->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65094->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65075->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65054->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65008->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65016->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65037->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65050->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65058->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65120->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65090->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65074->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65116->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65118->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65131->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65126->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65123->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65029->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65045->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65046->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65052->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65048->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65004->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65020->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65062->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65009->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65073->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65063->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65066->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65071->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65077->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65092->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65076->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65106->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:04:47+05:45" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:8090/health\": read tcp 127.0.0.1:65047->127.0.0.1:8090: read: connection reset by peer"
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_get_data.................: 4402   1087.41782/s
+    count_health...................: 3055   754.670931/s
+    count_post_data................: 4246   1048.881432/s
+    count_post_large...............: 2684   663.023496/s
+    dur_get_data...................: avg=62.59ms min=8.4ms   med=41.72ms max=168ms    p(90)=125.42ms p(95)=128.29ms p(99)=150.06ms
+    dur_health.....................: avg=87.97ms min=1.43ms  med=42ms    max=1.61s    p(90)=128.51ms p(95)=153.83ms p(99)=1.03s   
+    dur_post_data..................: avg=64.81ms min=17.68ms med=41.91ms max=176.54ms p(90)=126ms    p(95)=128.04ms p(99)=149.1ms 
+    dur_post_large.................: avg=66.48ms min=17.95ms med=41.9ms  max=154.51ms p(90)=126.22ms p(95)=128.36ms p(99)=149.79ms
+    status_200.....................: 5      1.235141/s
+    status_429.....................: 5146   1271.206747/s
+    status_500.....................: 9142   2258.331147/s
+    status_other...................: 94     23.220644/s
+
+    HTTP
+    http_req_duration..............: avg=69.36ms min=1.43ms  med=41.87ms max=1.61s    p(90)=126.26ms p(95)=129.12ms p(99)=168.39ms
+      { expected_response:true }...: avg=39.25ms min=33.41ms med=39.34ms max=44.03ms  p(90)=43.74ms  p(95)=43.89ms  p(99)=44ms    
+    http_req_failed................: 99.96% 14382 out of 14387
+    http_reqs......................: 14387  3553.993679/s
+
+    EXECUTION
+    iteration_duration.............: avg=69.98ms min=4.78ms  med=41.91ms max=1.62s    p(90)=126.3ms  p(95)=129.18ms p(99)=170.35ms
+    iterations.....................: 14387  3553.993679/s
+    vus............................: 250    min=250            max=250
+    vus_max........................: 250    min=250            max=250
+
+    NETWORK
+    data_received..................: 2.5 MB 626 kB/s
+    data_sent......................: 124 MB 31 MB/s
+
+
+

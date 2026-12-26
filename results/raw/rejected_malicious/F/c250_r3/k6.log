@@ -1,0 +1,31 @@
+time="2026-12-26T19:16:12+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56319->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:12+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56322->127.0.0.1:8090: read: connection reset by peer"
+time="2026-12-26T19:16:12+05:45" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:8090/api/data\": read tcp 127.0.0.1:56320->127.0.0.1:8090: read: connection reset by peer"
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_malicious......: 865     79.410267/s
+    dur_malicious........: avg=3.08s min=3.33ms med=5.12s max=6.11s p(90)=5.4s p(95)=5.43s p(99)=6.04s
+    status_400...........: 500     45.901889/s
+    status_500...........: 362     33.232967/s
+    status_other.........: 3       0.275411/s
+
+    HTTP
+    http_req_duration....: avg=3.08s min=3.33ms med=5.12s max=6.11s p(90)=5.4s p(95)=5.43s p(99)=6.04s
+    http_req_failed......: 100.00% 865 out of 865
+    http_reqs............: 865     79.410267/s
+
+    EXECUTION
+    iteration_duration...: avg=3.08s min=5.97ms med=5.12s max=6.11s p(90)=5.4s p(95)=5.43s p(99)=6.04s
+    iterations...........: 865     79.410267/s
+    vus..................: 250     min=250        max=250
+    vus_max..............: 250     min=250        max=250
+
+    NETWORK
+    data_received........: 149 kB  14 kB/s
+    data_sent............: 228 kB  21 kB/s
+
+
+

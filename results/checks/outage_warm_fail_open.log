@@ -1,0 +1,24 @@
+[guard_core.handlers.redis] 2026-12-26 19:26:15,622 - INFO - Redis connection established
+[guard_core.handlers.ratelimit] 2026-12-26 19:26:15,623 - INFO - Rate limiting Lua script loaded successfully
+[guard_core] 2026-12-26 19:26:15,623 - INFO - Security pipeline initialized with 14 checks: ['route_config', 'https_enforcement', 'request_size_content', 'required_headers', 'authentication', 'referrer', 'custom_validators', 'time_window', 'cloud_ip_refresh', 'ip_security', 'cloud_provider', 'user_agent', 'rate_limit', 'suspicious_activity'] (3 skipped)
+[guard_core.handlers.redis] 2026-12-26 19:26:15,848 - ERROR - Redis operation failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.handlers.redis] 2026-12-26 19:26:15,849 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:26:15,849 - WARNING - Skipping check ip_security: Redis unavailable, failing open (redis_fail_open=True)
+[guard_core.handlers.redis] 2026-12-26 19:26:15,866 - ERROR - Redis operation failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.handlers.ratelimit] 2026-12-26 19:26:15,866 - WARNING - Redis unavailable for rate limiting; using the in-memory window (redis_fail_open=True); with several workers the effective limit is workers x rate_limit
+[guard_core.handlers.redis] 2026-12-26 19:26:15,886 - ERROR - Redis operation failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.handlers.redis] 2026-12-26 19:26:15,886 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:26:15,886 - WARNING - Skipping check ip_security: Redis unavailable, failing open (redis_fail_open=True)
+[guard_core.handlers.redis] 2026-12-26 19:26:15,904 - ERROR - Redis operation failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.handlers.redis] 2026-12-26 19:26:15,924 - ERROR - Redis operation failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.handlers.redis] 2026-12-26 19:26:15,924 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:26:15,924 - WARNING - Skipping check ip_security: Redis unavailable, failing open (redis_fail_open=True)
+[guard_core.handlers.redis] 2026-12-26 19:26:15,942 - ERROR - Redis operation failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.handlers.redis] 2026-12-26 19:26:15,962 - ERROR - Redis operation failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.handlers.redis] 2026-12-26 19:26:15,962 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:26:15,962 - WARNING - Skipping check ip_security: Redis unavailable, failing open (redis_fail_open=True)
+[guard_core.handlers.redis] 2026-12-26 19:26:15,981 - ERROR - Redis operation failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.handlers.redis] 2026-12-26 19:26:16,000 - ERROR - Redis operation failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.handlers.redis] 2026-12-26 19:26:16,000 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:26:16,000 - WARNING - Skipping check ip_security: Redis unavailable, failing open (redis_fail_open=True)
+[guard_core.handlers.redis] 2026-12-26 19:26:16,019 - ERROR - Redis operation failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).

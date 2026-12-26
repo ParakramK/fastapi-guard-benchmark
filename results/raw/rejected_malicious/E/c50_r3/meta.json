@@ -1,0 +1,168 @@
+{
+  "accepted_requests": 0,
+  "app_cpu_pct_one_core": 102.489,
+  "app_cpu_seconds": 9.1024,
+  "app_cpu_us_per_request": 20272.66,
+  "app_rss_before_mb": 78.078,
+  "app_rss_mean_mb": 69.628,
+  "app_rss_peak_mb": 78.922,
+  "concurrency": 50,
+  "config": "E",
+  "effective_measured_seconds": 8.8813,
+  "env_overrides": {},
+  "error_rate": 0.0,
+  "event_loop_lag": {
+    "max_ms": 73.6147,
+    "mean_ms": 22.8932,
+    "p95_ms": 59.3944,
+    "windows": [
+      {
+        "max_ms": 65.4857,
+        "mean_ms": 11.3198,
+        "p95_ms": 42.0547,
+        "samples": 35,
+        "ts": 1798291607.9727411,
+        "window_end": 1798291607.9727411,
+        "window_start": 1798291606.950955
+      },
+      {
+        "max_ms": 73.6147,
+        "mean_ms": 28.037,
+        "p95_ms": 59.3944,
+        "samples": 23,
+        "ts": 1798291608.985227,
+        "window_end": 1798291608.985227,
+        "window_start": 1798291607.973035
+      },
+      {
+        "max_ms": 56.9981,
+        "mean_ms": 28.2514,
+        "p95_ms": 53.2111,
+        "samples": 22,
+        "ts": 1798291609.995868,
+        "window_end": 1798291609.995868,
+        "window_start": 1798291608.985544
+      },
+      {
+        "max_ms": 45.1002,
+        "mean_ms": 27.9586,
+        "p95_ms": 43.8593,
+        "samples": 23,
+        "ts": 1798291611.018455,
+        "window_end": 1798291611.018455,
+        "window_start": 1798291609.996151
+      },
+      {
+        "max_ms": 45.0376,
+        "mean_ms": 28.9327,
+        "p95_ms": 45.033,
+        "samples": 23,
+        "ts": 1798291612.0718348,
+        "window_end": 1798291612.0718348,
+        "window_start": 1798291611.018754
+      },
+      {
+        "max_ms": 53.551,
+        "mean_ms": 30.9149,
+        "p95_ms": 46.2022,
+        "samples": 21,
+        "ts": 1798291613.123873,
+        "window_end": 1798291613.123874,
+        "window_start": 1798291612.072147
+      },
+      {
+        "max_ms": 51.5483,
+        "mean_ms": 35.4967,
+        "p95_ms": 51.5483,
+        "samples": 19,
+        "ts": 1798291614.161242,
+        "window_end": 1798291614.161242,
+        "window_start": 1798291613.124139
+      },
+      {
+        "max_ms": 55.8534,
+        "mean_ms": 32.009,
+        "p95_ms": 55.8534,
+        "samples": 20,
+        "ts": 1798291615.201421,
+        "window_end": 1798291615.201421,
+        "window_start": 1798291614.161505
+      },
+      {
+        "max_ms": 44.1902,
+        "mean_ms": 29.1119,
+        "p95_ms": 43.2984,
+        "samples": 22,
+        "ts": 1798291616.2106612,
+        "window_end": 1798291616.2106612,
+        "window_start": 1798291615.201649
+      },
+      {
+        "max_ms": 1.1506,
+        "mean_ms": 0.9048,
+        "p95_ms": 1.1492,
+        "samples": 37,
+        "ts": 1798291616.9529521,
+        "window_end": 1798291616.9529521,
+        "window_start": 1798291616.210871
+      }
+    ]
+  },
+  "finished_at": 1798291616.713614,
+  "http_requests_per_second": 50.555,
+  "http_requests_per_second_wall": 47.738,
+  "k6": {
+    "dropped_iterations": 0,
+    "http_rate": 50.5554797411019,
+    "http_req_duration": {
+      "avg_ms": 982.258,
+      "max_ms": 1075.441,
+      "med_ms": 976.044,
+      "min_ms": 887.582,
+      "p90_ms": 1028.454,
+      "p95_ms": 1039.5262,
+      "p99_ms": 1069.2927
+    },
+    "http_req_failed_rate": 0.0,
+    "http_requests": 449,
+    "iterations": 449,
+    "kind_stats": {
+      "malicious": {
+        "avg_ms": 982.258,
+        "count": 449,
+        "max_ms": 1075.441,
+        "med_ms": 976.044,
+        "p90_ms": 1028.454,
+        "p95_ms": 1039.5262,
+        "p99_ms": 1069.2927
+      }
+    }
+  },
+  "k6_cpu_pct_one_core": 2.208,
+  "k6_cpu_seconds": 0.2077,
+  "measured_seconds": 8,
+  "measured_wall_seconds": 9.4056,
+  "mode": "malicious",
+  "note": "expected 400 from penetration detection",
+  "port": 8090,
+  "redis": {
+    "enabled": false
+  },
+  "redis_url": null,
+  "rejected_4xx_requests": 449,
+  "repeat": 3,
+  "server_error_requests": 0,
+  "started_at": 1798291601.257073,
+  "startup_seconds": 0.645,
+  "status_counts": {
+    "200": 0,
+    "400": 449,
+    "403": 0,
+    "429": 0,
+    "500": 0,
+    "other": 0
+  },
+  "suite": "rejected_malicious",
+  "warmup_seconds": 4,
+  "workers": 1
+}

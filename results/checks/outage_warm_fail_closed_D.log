@@ -1,0 +1,16 @@
+[guard_core.handlers.redis] 2026-12-26 19:26:13,149 - INFO - Redis connection established
+[guard_core.handlers.ratelimit] 2026-12-26 19:26:13,150 - INFO - Rate limiting Lua script loaded successfully
+[guard_core] 2026-12-26 19:26:13,150 - INFO - Security pipeline initialized with 14 checks: ['route_config', 'https_enforcement', 'request_size_content', 'required_headers', 'authentication', 'referrer', 'custom_validators', 'time_window', 'cloud_ip_refresh', 'ip_security', 'cloud_provider', 'user_agent', 'rate_limit', 'suspicious_activity'] (3 skipped)
+[guard_core.handlers.redis] 2026-12-26 19:26:13,315 - ERROR - Redis operation failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.handlers.redis] 2026-12-26 19:26:13,315 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:26:13,315 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:26:13,315 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:26:13,333 - ERROR - Redis operation failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.handlers.redis] 2026-12-26 19:26:13,333 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:26:13,333 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:26:13,333 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:26:13,351 - ERROR - Redis operation failed: Error 61 connecting to 127.0.0.1:6390. Connect call failed ('127.0.0.1', 6390).
+[guard_core.handlers.redis] 2026-12-26 19:26:13,352 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:26:13,352 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:26:13,352 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.ratelimit] 2026-12-26 19:26:13,668 - INFO - Rate limit Lua script reloaded after NOSCRIPT

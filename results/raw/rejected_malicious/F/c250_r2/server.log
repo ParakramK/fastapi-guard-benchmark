@@ -1,0 +1,1451 @@
+[guard_core.handlers.redis] 2026-12-26 19:16:42,605 - INFO - Redis connection established
+[guard_core.handlers.ratelimit] 2026-12-26 19:16:42,606 - INFO - Rate limiting Lua script loaded successfully
+[guard_core] 2026-12-26 19:16:42,606 - INFO - Security pipeline initialized with 14 checks: ['route_config', 'https_enforcement', 'request_size_content', 'required_headers', 'authentication', 'referrer', 'custom_validators', 'time_window', 'cloud_ip_refresh', 'ip_security', 'cloud_provider', 'user_agent', 'rate_limit', 'suspicious_activity'] (3 skipped)
+[guard_core.handlers.redis] 2026-12-26 19:16:42,733 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:42,733 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,733 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,733 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:42,733 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:42,734 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,734 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,734 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:42,734 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:42,734 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,734 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,734 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:42,734 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:42,734 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,734 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,734 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:42,734 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:42,734 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,734 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,734 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:42,734 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:42,734 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,735 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,735 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:42,764 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:42,764 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,764 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,764 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:42,765 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:42,765 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,765 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:42,765 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,010 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,010 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,011 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,011 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,011 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,011 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,011 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,011 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,011 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,011 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,011 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,011 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,011 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,011 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,011 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,011 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,012 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,012 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,012 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,012 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,012 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,012 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,012 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,012 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,012 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,012 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,012 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,012 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,012 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,012 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,012 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,012 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,012 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,012 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,013 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,013 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,015 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,015 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,015 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,015 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,015 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,015 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,015 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,015 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,015 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,015 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,015 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,015 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,016 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,016 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,016 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,016 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,016 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,016 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,016 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,016 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,016 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,016 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,016 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,016 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,016 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,016 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,016 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,016 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,016 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,016 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,017 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,017 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,017 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,017 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,017 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,017 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,017 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,017 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,017 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,017 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,017 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,017 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,017 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,017 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,017 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,017 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,017 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,017 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,018 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,018 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,018 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,018 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,018 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,018 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,018 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,018 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,018 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,018 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,018 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,018 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,018 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,018 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,018 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,018 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,018 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,018 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,018 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,018 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,019 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,019 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,019 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,019 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,019 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,019 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,019 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,019 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,019 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,019 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,019 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,019 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,019 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,019 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,019 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,019 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,020 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,020 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,020 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,020 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,020 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,020 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,020 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,020 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,020 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,020 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,020 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,020 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,020 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,020 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,020 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,020 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,020 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,020 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,020 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,021 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,023 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,024 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,024 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,024 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,024 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,024 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,024 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,024 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,024 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,024 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,024 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,024 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,024 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,024 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,024 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,024 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,025 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,025 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,025 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,025 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,025 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,025 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,025 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,025 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,025 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,025 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,025 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,025 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,025 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,025 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,025 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,025 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,025 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,025 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,026 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,026 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,026 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,026 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,026 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,026 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,026 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,026 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,026 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,026 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,026 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,026 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,026 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,026 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,026 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,026 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,026 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,026 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,027 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,027 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,027 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,027 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,027 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,027 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,027 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,027 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,027 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,027 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,027 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,027 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,027 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,027 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,027 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,027 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,027 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,027 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,027 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,027 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,028 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,028 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,028 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,028 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,028 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,028 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,028 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,028 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,028 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,028 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,028 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,028 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,028 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,029 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,029 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,029 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,029 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,029 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,029 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,029 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,031 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,031 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,031 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,031 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,031 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,031 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,031 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,031 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,031 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,032 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,032 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,032 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,032 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,032 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,032 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,032 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,032 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,032 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,032 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,032 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,032 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,032 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,032 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,032 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,032 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,032 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,032 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,032 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,033 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,033 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,033 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,033 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,035 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,035 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,035 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,035 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,035 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,035 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,035 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,035 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,035 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,035 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,035 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,036 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,036 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,036 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,036 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,036 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,036 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,036 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,036 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,036 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,036 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,036 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,036 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,036 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,036 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,036 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,036 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,036 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,037 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,037 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,037 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,037 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,037 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,037 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,037 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,037 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,037 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,037 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,037 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,037 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,037 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,037 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,037 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,037 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,037 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,037 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,037 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,037 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,038 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,038 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,038 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,038 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,038 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,038 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,038 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,038 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,038 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,038 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,038 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,038 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,038 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,038 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,038 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,038 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,038 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,038 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,041 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,041 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,041 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,041 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,041 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,041 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,041 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,041 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,041 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,041 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,041 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,041 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,041 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,041 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,041 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,042 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,042 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,042 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,042 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,042 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,042 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,042 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,042 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,042 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,042 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,042 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,042 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,042 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,042 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,042 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,042 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,042 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,042 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,042 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,043 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,043 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,043 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,043 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,043 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,043 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,043 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,043 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,043 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,043 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,043 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,043 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,043 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,043 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,043 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,043 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,043 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,043 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,043 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,043 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,044 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,044 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,044 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,044 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,044 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,044 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,044 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,044 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,044 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,044 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,044 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,044 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,044 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,044 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,044 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,044 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,044 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,044 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,044 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,044 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,045 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,045 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,045 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,045 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,045 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,045 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,045 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,045 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,045 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,045 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,045 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,045 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,045 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,045 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,045 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,045 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,045 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,045 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,046 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,046 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,046 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,046 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,046 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,046 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,046 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,046 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,046 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,046 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,046 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,046 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,046 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,046 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,046 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,046 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,047 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,047 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,047 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,047 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,047 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,047 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,047 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,047 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,047 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,047 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,047 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,047 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,047 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,047 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,047 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,047 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,047 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,047 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,048 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,048 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,048 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,048 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,048 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,048 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,048 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,048 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,048 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,048 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,048 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,048 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,048 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,048 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,048 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,048 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,048 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,048 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,048 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,048 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,049 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,049 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,049 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,049 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,049 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,049 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,049 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,049 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,049 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,049 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,049 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,049 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,049 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,049 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,049 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,049 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,049 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,050 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,050 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,050 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,050 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,050 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,050 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,050 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,050 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,050 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,050 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,050 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,050 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,050 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,050 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,050 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,050 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,050 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,050 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,050 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,051 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,051 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,051 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,051 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,051 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,051 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,051 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,051 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,051 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,051 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,051 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,051 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,051 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,051 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,051 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,051 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,051 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,051 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,051 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,051 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,052 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,052 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,052 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,052 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,125 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,125 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,125 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,125 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,125 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,125 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,125 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,125 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,125 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,125 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,125 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,125 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,126 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,126 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,126 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,126 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,126 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,126 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,126 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,126 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,126 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,126 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,126 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,126 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,127 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,127 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,127 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,127 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,127 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,127 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,127 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,127 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,127 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,127 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,127 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,127 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,127 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,127 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,127 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,127 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,127 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,127 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,127 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,127 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,128 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,128 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,128 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,128 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,128 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,128 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,128 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,128 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,128 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,128 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,128 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,128 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,128 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,128 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,128 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,128 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,128 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,128 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,128 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,128 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,129 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,129 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,129 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,129 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,129 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,129 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,129 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,129 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,129 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,129 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,129 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,129 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,129 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,129 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,129 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,129 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,130 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,130 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,130 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,130 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,130 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,130 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,130 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,130 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,130 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,130 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,130 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,130 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,130 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,130 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,130 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,130 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,130 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,130 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,131 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,131 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,131 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,131 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,131 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,131 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,131 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,131 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,131 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,131 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,131 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,131 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,131 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,131 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,131 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,131 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,131 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,131 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,132 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,132 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,132 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,132 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,132 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,132 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,132 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,132 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,132 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,132 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,132 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,132 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,132 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,132 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,132 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,132 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,132 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,132 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,133 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,133 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,133 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,133 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,133 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,133 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,133 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,133 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,133 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,133 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,133 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,133 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,133 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,133 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,133 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,133 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,134 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,134 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,134 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,134 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,134 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,134 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,134 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,134 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,134 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,134 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,134 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,134 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,134 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,134 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,134 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,134 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,134 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,134 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,135 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,135 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,135 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,135 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,135 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,135 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,135 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,135 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,135 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,135 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,135 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,135 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,135 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,135 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,135 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,135 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,135 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,135 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,135 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,135 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,136 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,136 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,136 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,136 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,136 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,136 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,136 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,136 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,136 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,136 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,136 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,136 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,136 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,136 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,136 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,136 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,136 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,136 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,136 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,136 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,137 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,137 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,137 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,137 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,137 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,137 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,137 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,137 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,137 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,137 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,137 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,137 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,137 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,137 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,137 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,137 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,137 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,137 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,137 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,137 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,138 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,138 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,138 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,138 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,138 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,138 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,138 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,138 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,138 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,138 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,138 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,138 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,138 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,138 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,138 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,138 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,138 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,138 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,139 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,139 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,139 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,139 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,139 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,139 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,139 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,139 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,139 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,139 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,139 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,139 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,139 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,139 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,139 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,139 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,139 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,139 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,140 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,140 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,140 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,140 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,140 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,140 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,140 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,140 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,140 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,140 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,140 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,140 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,140 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,140 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,140 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,140 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,140 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,140 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,141 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,141 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,141 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,141 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,141 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,141 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,141 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,141 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,141 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,141 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,141 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,141 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,141 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,141 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,141 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,141 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,141 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,141 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,142 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,142 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,142 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,142 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,142 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,142 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,142 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,142 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,142 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,142 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,142 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,142 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,142 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,142 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,142 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,142 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,142 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,142 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,142 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,142 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,143 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,143 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,143 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,143 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,143 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,143 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,143 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,143 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,143 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,143 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,143 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,143 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,143 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,143 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,143 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,143 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,143 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,143 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,144 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,144 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,144 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,144 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,144 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,144 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,144 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,144 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,144 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,144 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,144 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,144 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,144 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,144 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,144 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,144 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,144 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,144 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,144 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,145 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,145 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,145 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,145 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,145 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,145 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,145 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,145 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,145 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,145 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,145 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,145 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,145 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,145 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,145 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,145 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,145 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,145 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,146 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,291 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,291 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,291 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,291 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,291 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,291 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,291 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,291 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,291 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,291 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,291 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,291 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,292 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,292 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,292 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,292 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,292 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,292 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,292 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,292 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,292 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,292 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,292 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,292 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,292 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,292 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,292 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,292 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,293 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,293 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,293 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,293 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,293 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,293 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,293 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,293 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,293 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,293 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,293 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,293 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,293 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,293 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,293 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,293 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,293 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,293 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,293 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,293 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,294 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,294 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,294 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,294 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,294 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,294 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,294 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,294 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,294 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,294 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,294 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,294 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,294 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,294 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,294 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,294 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,295 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,295 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,295 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,295 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,295 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,295 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,295 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,295 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,295 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,295 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,295 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,295 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,295 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,295 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,295 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,295 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,295 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,295 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,296 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,296 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,296 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,296 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,296 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,296 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,296 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,296 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,296 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,296 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,296 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,296 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,296 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,296 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,296 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,296 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,296 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,296 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,297 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,297 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,297 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,297 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,297 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,297 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,297 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,297 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,297 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,297 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,297 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,297 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,297 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,297 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,297 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,297 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,297 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,297 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,297 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,297 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,298 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,298 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,298 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,298 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,298 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,298 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,298 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,298 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,298 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,298 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,298 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,298 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,298 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,298 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,298 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,298 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,298 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,298 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,299 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,299 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,299 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,299 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,299 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,299 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,299 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,299 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,299 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,299 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,299 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,299 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,299 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,299 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,299 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,299 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,299 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,299 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,300 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,300 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,300 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,300 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,300 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,300 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,300 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,300 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,300 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,300 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,300 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,300 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,300 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,300 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,300 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,300 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,301 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,301 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,301 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,301 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,301 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,301 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,301 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,301 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,301 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,301 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,301 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,301 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,301 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,301 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,301 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,301 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,427 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,427 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,427 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,427 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,427 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,427 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,427 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,427 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,427 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,427 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,427 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,427 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,428 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,428 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,428 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,428 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,428 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,428 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,428 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,428 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,428 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,428 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,428 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,428 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:50,428 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:50,428 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,428 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:50,428 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,297 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,297 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,297 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,297 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,298 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,298 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,298 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,298 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,298 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,298 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,298 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,298 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,298 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,298 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,298 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,298 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,298 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,298 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,298 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,298 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,298 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,299 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,299 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,299 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,299 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,299 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,299 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,299 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,434 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,434 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,434 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,434 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,487 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,487 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,487 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,487 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,487 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,487 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,488 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,488 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,488 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,488 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,488 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,488 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,488 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,488 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,488 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,488 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,488 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,488 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,488 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,488 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,488 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,488 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,488 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,488 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,489 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,489 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,489 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,489 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,489 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,489 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,489 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,489 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,489 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,489 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,489 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,489 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,489 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,489 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,489 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,489 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,489 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,489 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,489 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,490 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,490 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,490 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,490 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,490 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,490 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,490 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,490 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,490 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,490 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,490 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,490 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,490 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,490 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,490 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,490 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,490 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,491 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,491 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,491 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,491 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,491 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,491 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,491 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,491 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,491 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,491 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,491 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,491 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,491 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,491 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,491 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,491 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,492 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,492 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,492 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,492 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,492 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,492 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,492 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,492 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,492 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,492 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,492 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,492 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,492 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,492 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,492 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,492 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,492 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,492 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,492 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,492 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,493 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,493 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,493 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,493 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,493 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,493 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,493 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,493 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,493 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,493 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,493 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,493 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,493 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,493 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,493 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,493 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,493 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,494 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,494 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,494 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,494 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,494 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,494 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,494 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,494 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,494 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,494 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,494 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,494 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,494 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,494 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,494 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,494 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,494 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,494 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,494 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,495 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,495 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,495 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,495 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,495 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,495 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,495 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,495 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,495 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,495 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,495 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,495 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,495 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,495 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,495 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,495 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,495 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,495 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,495 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,495 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,622 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,622 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,622 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,622 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,623 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,623 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,623 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,623 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,623 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,623 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,623 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,623 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,688 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,688 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,688 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,688 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,688 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,688 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,688 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,688 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,689 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,689 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,689 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,689 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,689 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,689 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,689 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,689 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,689 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,689 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,689 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,689 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,689 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,689 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,689 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,689 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,689 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,690 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,690 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,690 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,690 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,690 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,690 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,690 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,690 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,690 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,690 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,690 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,690 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,690 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,690 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,690 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,690 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,690 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,690 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,690 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,691 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,691 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,691 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,691 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,691 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,691 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,691 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,691 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,691 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,691 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,691 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,691 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,692 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,692 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,692 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,692 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,692 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,692 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,692 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,692 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,692 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,692 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,692 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,692 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,692 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,692 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,692 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,692 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,693 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,693 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,693 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,693 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,693 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,693 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,693 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,693 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,693 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,693 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,693 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,693 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,693 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,693 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,693 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,693 - WARNING - Blocking request due to check error in fail-secure mode: ip_security
+[guard_core.handlers.redis] 2026-12-26 19:16:55,693 - ERROR - Redis operation failed: Too many connections
+[guard_core.handlers.redis] 2026-12-26 19:16:55,694 - ERROR - Redis operation failed: Redis connection failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,694 - ERROR - Error in security check ip_security (GuardRedisError): Redis operation failed
+[guard_core.core.checks.pipeline] 2026-12-26 19:16:55,694 - WARNING - Blocking request due to check error in fail-secure mode: ip_security

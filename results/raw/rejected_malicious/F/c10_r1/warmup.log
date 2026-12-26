@@ -1,0 +1,26 @@
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_malicious......: 210     51.372816/s
+    dur_malicious........: avg=193.79ms min=143.19ms med=193.32ms max=231.46ms p(90)=203.58ms p(95)=209.31ms p(99)=223.72ms
+    status_400...........: 210     51.372816/s
+
+    HTTP
+    http_req_duration....: avg=193.79ms min=143.19ms med=193.32ms max=231.46ms p(90)=203.58ms p(95)=209.31ms p(99)=223.72ms
+    http_req_failed......: 100.00% 210 out of 210
+    http_reqs............: 210     51.372816/s
+
+    EXECUTION
+    iteration_duration...: avg=193.88ms min=143.93ms med=193.35ms max=232.2ms  p(90)=203.63ms p(95)=209.91ms p(99)=224.53ms
+    iterations...........: 210     51.372816/s
+    vus..................: 10      min=10         max=10
+    vus_max..............: 10      min=10         max=10
+
+    NETWORK
+    data_received........: 36 kB   8.8 kB/s
+    data_sent............: 55 kB   14 kB/s
+
+
+

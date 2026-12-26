@@ -1,0 +1,314 @@
+{
+  "variants": {
+    "E_all_19cat": {
+      "get_data": {
+        "cpu_ms_max": 33.628,
+        "cpu_ms_median": 31.331,
+        "cpu_ms_min": 28.508,
+        "n": 30,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 31.613
+      },
+      "health": {
+        "cpu_ms_max": 34.654,
+        "cpu_ms_median": 30.129,
+        "cpu_ms_min": 21.404,
+        "n": 30,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 30.388
+      },
+      "post_large": {
+        "cpu_ms_max": 1670.652,
+        "cpu_ms_median": 1656.416,
+        "cpu_ms_min": 1642.909,
+        "n": 7,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 1666.221
+      },
+      "post_legit_text": {
+        "cpu_ms_max": 66.794,
+        "cpu_ms_median": 63.479,
+        "cpu_ms_min": 58.902,
+        "n": 20,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 63.974
+      },
+      "post_malicious": {
+        "cpu_ms_max": 61.2,
+        "cpu_ms_median": 55.414,
+        "cpu_ms_min": 50.663,
+        "n": 20,
+        "status": [
+          400
+        ],
+        "wall_ms_median": 55.769
+      },
+      "post_small": {
+        "cpu_ms_max": 74.686,
+        "cpu_ms_median": 69.446,
+        "cpu_ms_min": 66.032,
+        "n": 20,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 69.958
+      }
+    },
+    "E_body_off": {
+      "get_data": {
+        "cpu_ms_max": 20.308,
+        "cpu_ms_median": 16.407,
+        "cpu_ms_min": 14.718,
+        "n": 30,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 16.368
+      },
+      "health": {
+        "cpu_ms_max": 19.037,
+        "cpu_ms_median": 16.353,
+        "cpu_ms_min": 12.314,
+        "n": 30,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 16.319
+      },
+      "post_large": {
+        "cpu_ms_max": 26.008,
+        "cpu_ms_median": 23.239,
+        "cpu_ms_min": 21.508,
+        "n": 7,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 23.254
+      },
+      "post_legit_text": {
+        "cpu_ms_max": 27.689,
+        "cpu_ms_median": 22.361,
+        "cpu_ms_min": 20.329,
+        "n": 20,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 22.366
+      },
+      "post_malicious": {
+        "cpu_ms_max": 26.675,
+        "cpu_ms_median": 22.483,
+        "cpu_ms_min": 20.988,
+        "n": 20,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 22.52
+      },
+      "post_small": {
+        "cpu_ms_max": 27.355,
+        "cpu_ms_median": 22.85,
+        "cpu_ms_min": 20.974,
+        "n": 20,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 22.887
+      }
+    },
+    "E_body_off_min_samples_1000": {
+      "get_data": {
+        "cpu_ms_max": 15.421,
+        "cpu_ms_median": 14.28,
+        "cpu_ms_min": 13.527,
+        "n": 30,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 14.267
+      },
+      "health": {
+        "cpu_ms_max": 13.702,
+        "cpu_ms_median": 12.92,
+        "cpu_ms_min": 11.629,
+        "n": 30,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 12.903
+      },
+      "post_large": {
+        "cpu_ms_max": 69.422,
+        "cpu_ms_median": 49.776,
+        "cpu_ms_min": 39.689,
+        "n": 7,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 49.852
+      },
+      "post_legit_text": {
+        "cpu_ms_max": 113.219,
+        "cpu_ms_median": 98.577,
+        "cpu_ms_min": 80.545,
+        "n": 20,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 98.951
+      },
+      "post_malicious": {
+        "cpu_ms_max": 79.772,
+        "cpu_ms_median": 61.961,
+        "cpu_ms_min": 42.406,
+        "n": 20,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 62.126
+      },
+      "post_small": {
+        "cpu_ms_max": 22.75,
+        "cpu_ms_median": 21.289,
+        "cpu_ms_min": 20.211,
+        "n": 20,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 21.291
+      }
+    },
+    "E_min_samples_1000": {
+      "get_data": {
+        "cpu_ms_max": 16.642,
+        "cpu_ms_median": 15.787,
+        "cpu_ms_min": 14.632,
+        "n": 30,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 15.762
+      },
+      "health": {
+        "cpu_ms_max": 15.228,
+        "cpu_ms_median": 13.946,
+        "cpu_ms_min": 12.875,
+        "n": 30,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 13.899
+      },
+      "post_large": {
+        "cpu_ms_max": 1986.353,
+        "cpu_ms_median": 1826.975,
+        "cpu_ms_min": 1686.634,
+        "n": 7,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 1825.998
+      },
+      "post_legit_text": {
+        "cpu_ms_max": 118.82,
+        "cpu_ms_median": 83.051,
+        "cpu_ms_min": 66.345,
+        "n": 20,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 83.146
+      },
+      "post_malicious": {
+        "cpu_ms_max": 88.794,
+        "cpu_ms_median": 52.831,
+        "cpu_ms_min": 46.332,
+        "n": 20,
+        "status": [
+          400
+        ],
+        "wall_ms_median": 52.695
+      },
+      "post_small": {
+        "cpu_ms_max": 183.854,
+        "cpu_ms_median": 132.536,
+        "cpu_ms_min": 34.311,
+        "n": 20,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 132.81
+      }
+    },
+    "E_selected_7cat": {
+      "get_data": {
+        "cpu_ms_max": 20.746,
+        "cpu_ms_median": 18.01,
+        "cpu_ms_min": 16.16,
+        "n": 30,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 17.983
+      },
+      "health": {
+        "cpu_ms_max": 22.159,
+        "cpu_ms_median": 17.764,
+        "cpu_ms_min": 13.625,
+        "n": 30,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 17.747
+      },
+      "post_large": {
+        "cpu_ms_max": 797.417,
+        "cpu_ms_median": 791.672,
+        "cpu_ms_min": 782.967,
+        "n": 7,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 787.041
+      },
+      "post_legit_text": {
+        "cpu_ms_max": 37.973,
+        "cpu_ms_median": 35.033,
+        "cpu_ms_min": 32.586,
+        "n": 20,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 34.972
+      },
+      "post_malicious": {
+        "cpu_ms_max": 34.954,
+        "cpu_ms_median": 31.151,
+        "cpu_ms_min": 29.145,
+        "n": 20,
+        "status": [
+          400
+        ],
+        "wall_ms_median": 30.958
+      },
+      "post_small": {
+        "cpu_ms_max": 42.807,
+        "cpu_ms_median": 37.821,
+        "cpu_ms_min": 35.668,
+        "n": 20,
+        "status": [
+          200
+        ],
+        "wall_ms_median": 37.747
+      }
+    }
+  }
+}

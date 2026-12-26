@@ -1,0 +1,27 @@
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    count_legit....................: 320    39.003566/s
+    dur_legit......................: avg=255.93ms min=226.62ms med=256.22ms max=275.28ms p(90)=264.19ms p(95)=266.22ms p(99)=269.43ms
+    status_200.....................: 320    39.003566/s
+
+    HTTP
+    http_req_duration..............: avg=255.93ms min=226.62ms med=256.22ms max=275.28ms p(90)=264.19ms p(95)=266.22ms p(99)=269.43ms
+      { expected_response:true }...: avg=255.93ms min=226.62ms med=256.22ms max=275.28ms p(90)=264.19ms p(95)=266.22ms p(99)=269.43ms
+    http_req_failed................: 0.00%  0 out of 320
+    http_reqs......................: 320    39.003566/s
+
+    EXECUTION
+    iteration_duration.............: avg=256ms    min=226.66ms med=256.36ms max=275.31ms p(90)=264.24ms p(95)=266.26ms p(99)=269.47ms
+    iterations.....................: 320    39.003566/s
+    vus............................: 10     min=10       max=10
+    vus_max........................: 10     min=10       max=10
+
+    NETWORK
+    data_received..................: 73 kB  8.9 kB/s
+    data_sent......................: 166 kB 20 kB/s
+
+
+
