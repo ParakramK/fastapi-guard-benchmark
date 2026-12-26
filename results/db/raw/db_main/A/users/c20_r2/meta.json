@@ -1,0 +1,264 @@
+{
+  "accepted_requests": 21849,
+  "app_cpu_pct_one_core": 98.788,
+  "app_cpu_seconds": 7.9099,
+  "app_cpu_us_per_request": 362.025,
+  "app_rss_before_mb": 101.344,
+  "app_rss_mean_mb": 102.439,
+  "app_rss_peak_mb": 104.141,
+  "concurrency": 20,
+  "config": "A",
+  "database_url": "postgresql+asyncpg://bench:bench@127.0.0.1:6391/bench",
+  "db_metrics": {
+    "error_types": {},
+    "errors_total": 0,
+    "handler_ms": {
+      "avg": 5.8257,
+      "max": 22.6271,
+      "p50": 5.744,
+      "p95": 6.7109,
+      "p99": 7.378
+    },
+    "pool_state_at_snapshot": {
+      "checked_in": 10,
+      "checked_out": 0,
+      "overflow": 0,
+      "size": 10
+    },
+    "pool_timeouts": 0,
+    "pool_wait_ms": {
+      "avg": 0.0323,
+      "max": 15.821,
+      "p50": 0.0221,
+      "p95": 0.0311,
+      "p99": 0.0547
+    },
+    "queries_per_request": {
+      "avg": 1.0,
+      "max": 1.0,
+      "p50": 1.0,
+      "p95": 1.0,
+      "p99": 1.0
+    },
+    "query_count": 21849,
+    "query_exec_ms": {
+      "avg": 2.9392,
+      "max": 8.5998,
+      "p50": 2.8984,
+      "p95": 3.5739,
+      "p99": 4.0174
+    },
+    "query_exec_ms_avg": 2.9392,
+    "query_exec_ms_total": 64218.2221,
+    "recorded_requests": 21849,
+    "sql_total_ms_per_request": {
+      "avg": 2.9392,
+      "max": 8.5998,
+      "p50": 2.8984,
+      "p95": 3.5739,
+      "p99": 4.0174
+    }
+  },
+  "effective_measured_seconds": 8.007,
+  "endpoint": "users",
+  "error_rate": 0.0,
+  "event_loop_lag": {
+    "max_ms": 4.5431,
+    "mean_ms": 1.3999,
+    "p95_ms": 4.5431,
+    "windows": [
+      {
+        "max_ms": 4.1487,
+        "mean_ms": 1.2185,
+        "p95_ms": 2.2581,
+        "samples": 51,
+        "ts": 1798297637.612145,
+        "window_end": 1798297637.612145,
+        "window_start": 1798297636.592142
+      },
+      {
+        "max_ms": 2.6589,
+        "mean_ms": 1.4455,
+        "p95_ms": 2.0983,
+        "samples": 51,
+        "ts": 1798297638.631714,
+        "window_end": 1798297638.631715,
+        "window_start": 1798297637.612413
+      },
+      {
+        "max_ms": 2.3722,
+        "mean_ms": 1.3874,
+        "p95_ms": 2.0799,
+        "samples": 51,
+        "ts": 1798297639.6509771,
+        "window_end": 1798297639.6509771,
+        "window_start": 1798297638.631998
+      },
+      {
+        "max_ms": 2.7425,
+        "mean_ms": 1.5415,
+        "p95_ms": 2.0517,
+        "samples": 50,
+        "ts": 1798297640.651894,
+        "window_end": 1798297640.651894,
+        "window_start": 1798297639.6512341
+      },
+      {
+        "max_ms": 2.3597,
+        "mean_ms": 1.5367,
+        "p95_ms": 2.0816,
+        "samples": 51,
+        "ts": 1798297641.671444,
+        "window_end": 1798297641.671445,
+        "window_start": 1798297640.652148
+      },
+      {
+        "max_ms": 2.6167,
+        "mean_ms": 1.4437,
+        "p95_ms": 1.9604,
+        "samples": 50,
+        "ts": 1798297642.671674,
+        "window_end": 1798297642.671674,
+        "window_start": 1798297641.671697
+      },
+      {
+        "max_ms": 2.6417,
+        "mean_ms": 1.5351,
+        "p95_ms": 2.2728,
+        "samples": 51,
+        "ts": 1798297643.691284,
+        "window_end": 1798297643.691285,
+        "window_start": 1798297642.671919
+      },
+      {
+        "max_ms": 2.4468,
+        "mean_ms": 1.4061,
+        "p95_ms": 1.9279,
+        "samples": 50,
+        "ts": 1798297644.691526,
+        "window_end": 1798297644.691526,
+        "window_start": 1798297643.6915278
+      },
+      {
+        "max_ms": 2.0032,
+        "mean_ms": 1.1831,
+        "p95_ms": 1.8152,
+        "samples": 51,
+        "ts": 1798297645.7109382,
+        "window_end": 1798297645.7109382,
+        "window_start": 1798297644.6918058
+      },
+      {
+        "max_ms": 4.5431,
+        "mean_ms": 1.1162,
+        "p95_ms": 4.5431,
+        "samples": 17,
+        "ts": 1798297646.051171,
+        "window_end": 1798297646.051171,
+        "window_start": 1798297645.711346
+      }
+    ]
+  },
+  "finished_at": 1798297645.811297,
+  "http_requests_per_second": 2728.746,
+  "http_requests_per_second_wall": 2572.452,
+  "k6": {
+    "dropped_iterations": 0,
+    "http_rate": 2728.745874690504,
+    "http_req_duration": {
+      "avg_ms": 7.2956,
+      "max_ms": 26.962,
+      "med_ms": 7.192,
+      "min_ms": 4.66,
+      "p90_ms": 7.94,
+      "p95_ms": 8.236,
+      "p99_ms": 9.001
+    },
+    "http_req_failed_rate": 0.0,
+    "http_requests": 21849,
+    "iterations": 21849,
+    "kind_stats": {}
+  },
+  "k6_cpu_pct_one_core": 38.811,
+  "k6_cpu_seconds": 3.2964,
+  "measured_seconds": 8,
+  "measured_wall_seconds": 8.4935,
+  "note": "",
+  "pg_container": "guard-bench-postgres",
+  "port": 8090,
+  "postgres": {
+    "cgroup": {
+      "cpu_samples": 43,
+      "cpu_seconds": 2.53999,
+      "error": null,
+      "memory_bytes_mean": 102315413,
+      "memory_bytes_min": 86016000,
+      "memory_bytes_peak": 104562688,
+      "memory_samples": 43,
+      "span_seconds": 8.4621
+    },
+    "connections": {
+      "active": {
+        "max": 1,
+        "mean": 0.048
+      },
+      "error": null,
+      "idle": {
+        "max": 14,
+        "mean": 10.289
+      },
+      "idle_in_transaction": {
+        "max": 12,
+        "mean": 8.855
+      },
+      "samples": 83,
+      "states_mean": {
+        "active": 0.048,
+        "idle": 10.289,
+        "idle in transaction": 8.855
+      },
+      "total_connections": {
+        "max": 20,
+        "mean": 19.193
+      }
+    },
+    "cpu_pct_one_core": 30.016,
+    "cpu_seconds_in_samples": 2.53999,
+    "query_exec_ms_per_request": 0.0144,
+    "stat_statements": {
+      "calls": 21849,
+      "mean_exec_ms_per_call": 0.014381,
+      "statements": [
+        {
+          "calls": 21849,
+          "mean_exec_ms": 0.014381,
+          "query": "SELECT id, email, name, country, is_active, created_at FROM users WHERE id = $1",
+          "rows": 21849,
+          "total_exec_ms": 314.2028
+        }
+      ],
+      "total_exec_ms": 314.2028
+    },
+    "stat_statements_calls_per_request": 1.0
+  },
+  "redis": {
+    "enabled": false
+  },
+  "redis_url": null,
+  "rejected_4xx_requests": 0,
+  "repeat": 2,
+  "server_error_requests": 0,
+  "started_at": 1798297631.779159,
+  "startup_seconds": 0.823,
+  "status_counts": {
+    "200": 21849,
+    "400": 0,
+    "403": 0,
+    "429": 0,
+    "500": 0,
+    "other": 0
+  },
+  "suite": "db_main",
+  "warmup_seconds": 4,
+  "workers": 1
+}

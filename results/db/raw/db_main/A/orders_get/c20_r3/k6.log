@@ -1,0 +1,26 @@
+time="2026-12-26T21:00:38+05:45" level=warning msg="The test has generated metrics with 100924 unique time series, which is higher than the suggested limit of 100000 and could cause high memory usage. Consider not using high-cardinality values like unique IDs as metric tags or, if you need them in the URL, use the name metric tag or URL grouping. See https://grafana.com/docs/k6/latest/using-k6/tags-and-groups/ for details." component=metrics-engine-ingester
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    status_200.....................: 20452  2554.245559/s
+
+    HTTP
+    http_req_duration..............: avg=7.78ms min=5.75ms med=7.46ms max=46.85ms p(90)=8.75ms p(95)=9.57ms p(99)=12.48ms
+      { expected_response:true }...: avg=7.78ms min=5.75ms med=7.46ms max=46.85ms p(90)=8.75ms p(95)=9.57ms p(99)=12.48ms
+    http_req_failed................: 0.00%  0 out of 20452
+    http_reqs......................: 20452  2554.245559/s
+
+    EXECUTION
+    iteration_duration.............: avg=7.82ms min=5.78ms med=7.5ms  max=46.88ms p(90)=8.8ms  p(95)=9.61ms p(99)=12.54ms
+    iterations.....................: 20452  2554.245559/s
+    vus............................: 20     min=20         max=20
+    vus_max........................: 20     min=20         max=20
+
+    NETWORK
+    data_received..................: 7.8 MB 970 kB/s
+    data_sent......................: 1.7 MB 217 kB/s
+
+
+

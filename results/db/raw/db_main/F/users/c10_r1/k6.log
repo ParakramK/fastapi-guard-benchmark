@@ -1,0 +1,25 @@
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    status_200.....................: 828    102.874293/s
+
+    HTTP
+    http_req_duration..............: avg=96.93ms min=55.57ms med=96.89ms max=113.28ms p(90)=102.69ms p(95)=105.15ms p(99)=110.78ms
+      { expected_response:true }...: avg=96.93ms min=55.57ms med=96.89ms max=113.28ms p(90)=102.69ms p(95)=105.15ms p(99)=110.78ms
+    http_req_failed................: 0.00%  0 out of 828
+    http_reqs......................: 828    102.874293/s
+
+    EXECUTION
+    iteration_duration.............: avg=96.99ms min=55.62ms med=96.96ms max=113.52ms p(90)=102.76ms p(95)=105.21ms p(99)=110.85ms
+    iterations.....................: 828    102.874293/s
+    vus............................: 10     min=10       max=10
+    vus_max........................: 10     min=10       max=10
+
+    NETWORK
+    data_received..................: 216 kB 27 kB/s
+    data_sent......................: 68 kB  8.5 kB/s
+
+
+
